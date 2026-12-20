@@ -1,4 +1,4 @@
-import { z } from "astro:content";
+import { z } from "astro/zod";
 import { languageCodeSchema, yearSchema } from "~/schema";
 
 export const paramsSchema = z.object({
