@@ -1,6 +1,10 @@
 {
   "name": "rising-stars",
   "version": "8.1.0",
+  "packageManager": "pnpm@12.3.4",
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
