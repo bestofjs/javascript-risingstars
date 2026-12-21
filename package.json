@@ -27,7 +27,7 @@
     "fs-extra": "^11.3.2",
     "globby": "^16.0.0",
     "htmx.org": "^2.0.8",
-    "i18next": "^25.7.2",
+    "i18next": "^25.10.6",
     "numeral": "^2.0.6",
     "preact": "^10.28.0",
     "remark": "^15.0.1",
@@ -41,7 +41,7 @@
     "@types/numeral": "^2.0.5",
     "prettier": "^3.7.4",
     "prettier-plugin-astro": "^0.14.1",
-    "typescript": "5.9.3"
+    "typescript": "6.0.3"
   },
   "license": "MIT"
 }
