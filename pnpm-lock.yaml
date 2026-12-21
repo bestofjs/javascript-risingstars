@@ -133,9 +133,6 @@ importers:
       astro:
         specifier: 7.5.2
         version: 7.5.2(@types/node@22.15.0)(@vercel/functions@2.2.13)(jiti@2.4.2)(yaml@2.7.1)
-      astro-font:
-        specifier: ^1.1.0
-        version: 1.1.0
       es-toolkit:
         specifier: ^1.43.0
         version: 1.43.0
@@ -1646,9 +1643,6 @@ packages:
   aria-query@5.3.2:
     resolution: {integrity: sha512-COROpnaoap1E2F000S62r6A60uHZnmlvomhfyT2DlTcrY1OrBKn2UhH7qn5wTC9zMvD0AY7csdPSNwKP+7WiQw==}
     engines: {node: '>= 0.4'}
-
-  astro-font@1.1.0:
-    resolution: {integrity: sha512-hj1A0MkaJTeaArBpf1m9s4Nxu1Bn9h0QiEPeR9Dfjle25pT4CH4higzuadWzCRSvhGO2SzbM11YwZEF+cmLDxg==}
 
   astro@7.5.2:
     resolution: {integrity: sha512-LqQvANKB4lwqc3mJc45R5flT/8P0djALYpJoZTnmb+8SNDgJHkvhB4NeMSjESDy3Pnk4T0LcshjbFYHcnst62g==}
@@ -4632,8 +4626,6 @@ snapshots:
       picomatch: 2.3.1
 
   aria-query@5.3.2: {}
-
-  astro-font@1.1.0: {}
 
   astro@7.5.2(@types/node@22.15.0)(@vercel/functions@2.2.13)(jiti@2.4.2)(yaml@2.7.1):
     dependencies:
