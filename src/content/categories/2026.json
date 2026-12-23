@@ -3,7 +3,9 @@
     "key": "all",
     "limit": 10,
     "count": 50,
-    "excludedTags": ["ai"],
+    "excludedTags": [
+      "ai"
+    ],
     "availableComments": []
   },
   {
@@ -13,34 +15,65 @@
   },
   {
     "key": "react",
-    "tags": ["react", "react-native"],
+    "tags": [
+      "react",
+      "react-native"
+    ],
     "count": 20,
-    "excluded": ["react", "react-native", "storybook", "trpc", "expo"],
-    "availableComments": []
+    "excluded": [
+      "react",
+      "react-native",
+      "storybook",
+      "trpc",
+      "expo"
+    ],
+    "availableComments": [
+      "en"
+    ],
+    "guest": "rwieruch"
   },
   {
     "key": "nodejs-framework",
-    "tags": ["nodejs-framework", "fullstack"],
+    "tags": [
+      "nodejs-framework",
+      "fullstack"
+    ],
     "count": 20,
     "availableComments": []
   },
   {
     "key": "build",
-    "tags": ["build", "lint", "formatter"],
+    "tags": [
+      "build",
+      "lint",
+      "formatter"
+    ],
     "limit": 5,
     "count": 10,
-    "availableComments": []
+    "availableComments": [
+      "en"
+    ],
+    "guest": "slorber"
   },
   {
     "key": "ai",
-    "tags": ["ml", "ai"],
+    "tags": [
+      "ml",
+      "ai"
+    ],
     "limit": 10,
     "count": 20,
-    "availableComments": []
+    "availableComments": [
+      "en"
+    ],
+    "guest": "jherr"
   },
   {
     "key": "mobile",
-    "tags": ["mobile", "react-native"],
+    "tags": [
+      "mobile",
+      "react-native"
+    ],
     "limit": 10,
     "count": 10,
     "availableComments": []
@@ -48,23 +81,40 @@
   {
     "key": "vue",
     "count": 10,
-    "excluded": ["vuejs", "vuejs-2", "directus", "wikijs", "tiptap"],
-    "excludedTags": ["react", "nextjs"],
+    "excluded": [
+      "vuejs",
+      "vuejs-2",
+      "directus",
+      "wikijs",
+      "tiptap"
+    ],
+    "excludedTags": [
+      "react",
+      "nextjs"
+    ],
     "availableComments": []
   },
   {
     "key": "statemanagement",
-    "tags": ["state"],
+    "tags": [
+      "state"
+    ],
     "limit": 5,
     "count": 10,
     "availableComments": []
   },
   {
     "key": "css-in-js",
-    "tags": ["css-in-js", "atomic-css", "css-lib"],
+    "tags": [
+      "css-in-js",
+      "atomic-css",
+      "css-lib"
+    ],
     "count": 10,
     "availableComments": [],
-    "excluded": ["chakra-ui"]
+    "excluded": [
+      "chakra-ui"
+    ]
   },
   {
     "key": "component",
@@ -74,9 +124,17 @@
   },
   {
     "key": "test-framework",
-    "tags": ["test", "test-framework", "automation"],
-    "excludedTags": ["ai"],
-    "excluded": ["json-server"],
+    "tags": [
+      "test",
+      "test-framework",
+      "automation"
+    ],
+    "excludedTags": [
+      "ai"
+    ],
+    "excluded": [
+      "json-server"
+    ],
     "count": 10,
     "availableComments": []
   },
