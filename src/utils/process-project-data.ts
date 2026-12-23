@@ -20,7 +20,12 @@ function filterByTag(sortedProjects: RawProject[], category: Category) {
   const { key, excluded, count } = category;
   const isMatching = (project: RawProject) => {
     if (key === "all") {
-      return !["learning", "meta"].some((tag) => project.tags.includes(tag));
+      const excludedTags = [
+        "learning",
+        "meta",
+        ...(category.excludedTags || []),
+      ];
+      return !excludedTags.some((tag) => project.tags.includes(tag));
     }
     return isMatchingTag(category, project);
   };

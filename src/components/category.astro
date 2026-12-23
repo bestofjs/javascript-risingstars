@@ -49,13 +49,23 @@ const hasComment = !availableComments || availableComments.includes(language);
 
     <div class:list={hasComment ? "two-columns-layout" : "one-column-layout"}>
       <div class="rankings">
-        <ProjectList
-          projects={topProjects}
-          language={language}
-          year={year}
-          openFirstProject={tag === "all"}
-          starDeltaReference={projects[0].delta}
-        />
+        {
+          topProjects.length > 0 ? (
+            <ProjectList
+              projects={topProjects}
+              language={language}
+              year={year}
+              openFirstProject={tag === "all"}
+              starDeltaReference={topProjects[0].delta}
+            />
+          ) : (
+            <p>
+              {t("categories.empty", {
+                defaultValue: "No projects are available for this category.",
+              })}
+            </p>
+          )
+        }
 
         {
           projects.length > limit && (

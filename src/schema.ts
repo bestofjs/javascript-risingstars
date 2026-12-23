@@ -53,7 +53,7 @@ export const allLanguagesSchema = z.array(languageSchema);
 
 export type Language = z.infer<typeof languageSchema>;
 
-export const yearSchema = z.coerce.number().min(2016).max(2025);
+export const yearSchema = z.coerce.number().min(2016).max(2026);
 
 export const allYearsSchema = z.array(
   z.object({

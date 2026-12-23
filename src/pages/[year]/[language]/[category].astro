@@ -59,6 +59,6 @@ const extraProjects = projects.slice(offset);
     year={year}
     language={language}
     offset={offset}
-    starDeltaReference={projects[0].delta}
+    starDeltaReference={projects[0]?.delta ?? 0}
   />
 </div>
