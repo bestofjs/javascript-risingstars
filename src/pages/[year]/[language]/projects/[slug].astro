@@ -34,7 +34,10 @@ const { projectsBySlug } = await fetchPageProps(year, language);
 const project = projectsBySlug.get(slug);
 invariant(project, `Project not found: ${slug}`);
 
-const rawItems = await getCollection("projects");
+const rawItems = await getCollection(
+  "projects",
+  ({ data }) => data.projects.length > 0,
+);
 
 const byYearData = orderBy(rawItems, ["id"], ["asc"]).map((item) => ({
   x: `'` + item.id.slice(2),

@@ -37,7 +37,11 @@
   },
   {
     "year": 2025,
-    "languages": ["en", "es", "zh", "ja"],
+    "languages": ["en", "es", "zh", "ja"]
+  },
+  {
+    "year": 2026,
+    "languages": ["en"],
     "current": true
   }
 ]

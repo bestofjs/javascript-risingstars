@@ -10,6 +10,7 @@ import Conclusion from "~/components/conclusion.astro";
 import ContributorsSection from "~/components/contributors-section.astro";
 import Footer from "~/components/footer.astro";
 import HtmxStyles from "~/components/htmx-styles.astro";
+import { useTranslations } from "~/i18n/utils";
 
 import { fetchPageProps } from "~/fetch-page-props";
 import LoadingIndicator from "~/components/loading-indicator.astro";
@@ -25,7 +26,7 @@ export function getStaticPaths() {
   const settings = getYearSettings();
   return settings
     .flatMap(({ year, languages }) =>
-      languages.map((language) => ({ year: year.toString(), language }))
+      languages.map((language) => ({ year: year.toString(), language })),
     )
     .map(({ year, language }) => ({ params: { year, language } }));
 }
@@ -33,7 +34,12 @@ export function getStaticPaths() {
 const { year, language } = parsePageParams(Astro.params);
 const allYears = getAllYears();
 const languages = getAvailableLanguages(year);
-const { categories, projectsByTag } = await fetchPageProps(year, language);
+const { categories, projectsBySlug, projectsByTag } = await fetchPageProps(
+  year,
+  language,
+);
+const hasRankings = projectsBySlug.size > 0;
+const { t } = await useTranslations(language, year);
 const topCategoryCount = 8; // categories loaded eagerly
 ---
 
@@ -41,46 +47,52 @@ const topCategoryCount = 8; // categories loaded eagerly
   <Header year={year} language={language!} availableLanguages={languages} />
   <YearNavigator year={year} allYears={allYears} />
   <Banner year={year} language={language} />
-  <Introduction year={year!} language={language!} />
-  <div class="main">
-    <TableOfContent
-      projects={projectsByTag}
-      categories={categories}
-      year={year}
-      language={language}
-    />
-    {
-      categories
-        .slice(0, topCategoryCount)
-        .map((category) => (
-          <Category
-            category={category}
-            projects={projectsByTag[category.key]}
-            language={language}
+  {
+    hasRankings ? (
+      <>
+        <Introduction year={year} language={language} />
+        <div class="main">
+          <TableOfContent
+            projects={projectsByTag}
+            categories={categories}
             year={year}
+            language={language}
           />
-        ))
-    }
-    {
-      categories.slice(topCategoryCount).map((category) => (
-        <section
-          class="section"
-          id={`section-${category.key}`}
-          hx-get={`/${year}/${language}/${category.key}`}
-          hx-select="section"
-          hx-swap="outerHTML"
-          hx-trigger="revealed"
-        >
-          <div class={`container small-container`}>
-            <div class="skeleton">
-              <LoadingIndicator width={76} height={76} />
-            </div>
-          </div>
-        </section>
-      ))
-    }
-  </div>
-  <Conclusion year={year} language={language} />
+          {categories.slice(0, topCategoryCount).map((category) => (
+            <Category
+              category={category}
+              projects={projectsByTag[category.key]}
+              language={language}
+              year={year}
+            />
+          ))}
+          {categories.slice(topCategoryCount).map((category) => (
+            <section
+              class="section"
+              id={`section-${category.key}`}
+              hx-get={`/${year}/${language}/${category.key}`}
+              hx-select="section"
+              hx-swap="outerHTML"
+              hx-trigger="revealed"
+            >
+              <div class="container small-container">
+                <div class="skeleton">
+                  <LoadingIndicator width={76} height={76} />
+                </div>
+              </div>
+            </section>
+          ))}
+        </div>
+        <Conclusion year={year} language={language} />
+      </>
+    ) : (
+      <div class="section main">
+        <p class="container small-container">
+          {t("introduction.rankings_pending")}
+        </p>
+      </div>
+    )
+  }
   <ContributorsSection
     year={year}
     language={language}
