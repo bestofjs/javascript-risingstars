@@ -18,7 +18,11 @@ function getPath(year: number, language: LanguageCode) {
   document
     .getElementById("language-dropdown")!
     .addEventListener("change", (event: Event) => {
-      const path = (event.target as HTMLSelectElement).value;
+      const select = event.target as HTMLSelectElement;
+      const path = select.value;
+      // Browsers restore the selection on "Back", so reset it before leaving
+      select.querySelector<HTMLOptionElement>("option[selected]")!.selected =
+        true;
       window.location.href = path;
     });
 </script>
@@ -28,12 +32,16 @@ function getPath(year: number, language: LanguageCode) {
       <select
         id="language-dropdown"
         class="language-dropdown"
-        value={getPath(year, currentLanguage)}
         aria-label="Language"
       >
         {
           languages.map((item) => (
-            <option value={getPath(year, item.code)}>{item.text}</option>
+            <option
+              value={getPath(year, item.code)}
+              selected={item.code === currentLanguage}
+            >
+              {item.text}
+            </option>
           ))
         }
       </select>
