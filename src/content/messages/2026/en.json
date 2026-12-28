@@ -37,6 +37,15 @@
     "chart": "Charting libraries",
     "component": "Component Libraries"
   },
+  "pills": {
+    "label": "Filter projects",
+    "all": "All",
+    "personal-agents": "Personal Agents",
+    "coding-agents": "Coding Agents",
+    "context-memory": "Context & Memory",
+    "orchestrators": "Orchestrators",
+    "mcp": "MCP"
+  },
   "social": {
     "text": "Check the JavaScript landscape in 2026"
   }

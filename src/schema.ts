@@ -62,6 +62,13 @@ export const allYearsSchema = z.array(
   }),
 );
 
+export const pillSchema = z.object({
+  key: z.string(),
+  tags: z.array(z.string()).min(1),
+});
+
+export type Pill = z.infer<typeof pillSchema>;
+
 export const categorySchema = z.object({
   key: z.string(),
   limit: z.number().optional(),
@@ -74,6 +81,7 @@ export const categorySchema = z.object({
   expertStories: z.array(z.string()).optional(),
   disabled: z.boolean().optional(),
   isTruncated: z.boolean().optional(),
+  pills: z.array(pillSchema).optional(),
 });
 
 export type Category = z.infer<typeof categorySchema>;

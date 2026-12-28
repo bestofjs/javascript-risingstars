@@ -39,7 +39,14 @@
     "limit": 10,
     "count": 30,
     "availableComments": ["en"],
-    "guest": "jherr"
+    "guest": "jherr",
+    "pills": [
+      { "key": "personal-agents", "tags": ["ai-assistant"] },
+      { "key": "coding-agents", "tags": ["ai-coding-agent"] },
+      { "key": "context-memory", "tags": ["ai-context"] },
+      { "key": "orchestrators", "tags": ["ai-orchestrator"] },
+      { "key": "mcp", "tags": ["mcp"] }
+    ]
   },
   {
     "key": "mobile",

@@ -53,12 +53,16 @@ const extraProjects = projects.slice(offset);
   category={category}
 />
 
-<div class="extra-projects">
-  <ProjectList
-    projects={extraProjects}
-    year={year}
-    language={language}
-    offset={offset}
-    starDeltaReference={projects[0]?.delta ?? 0}
-  />
-</div>
+{
+  !category.pills?.length && (
+    <div class="extra-projects">
+      <ProjectList
+        projects={extraProjects}
+        year={year}
+        language={language}
+        offset={offset}
+        starDeltaReference={projects[0]?.delta ?? 0}
+      />
+    </div>
+  )
+}
