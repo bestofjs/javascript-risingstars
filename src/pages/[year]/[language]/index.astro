@@ -39,7 +39,7 @@ const topCategoryCount = 8; // categories loaded eagerly
 
 <Layout year={year} language={language}>
   <Header year={year} language={language!} availableLanguages={languages} />
-  <YearNavigator year={year} allYears={allYears} />
+  <YearNavigator year={year} language={language} allYears={allYears} />
   <Banner year={year} language={language} />
   <Introduction year={year!} language={language!} />
   <div class="main">

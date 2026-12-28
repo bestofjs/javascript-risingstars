@@ -1,16 +1,28 @@
 ---
+import type { LanguageCode } from "~/schema";
+import { getAvailableLanguages } from "~/settings";
+
 export interface Props {
   allYears: number[];
   year: number;
+  language: LanguageCode;
 }
 
-const { allYears, year: activeYear } = Astro.props;
+const { allYears, year: activeYear, language } = Astro.props;
 
 const hasPreviousYear = activeYear !== allYears[0];
 const hasNextYear = activeYear !== allYears[allYears.length - 1];
 
 function abbreviateYear(year: number) {
   return "’" + year.toString().slice(2);
+}
+
+// Keep the current language, or use English if the edition is not translated
+function getPath(year: number) {
+  const isTranslated = getAvailableLanguages(year).some(
+    ({ code }) => code === language,
+  );
+  return `/${year}/${isTranslated ? language : "en"}`;
 }
 ---
 
@@ -19,7 +31,7 @@ function abbreviateYear(year: number) {
     <div class="year-menu">
       {
         hasPreviousYear && (
-          <a href={`/${activeYear - 1}/en`} class="mobile-link">
+          <a href={getPath(activeYear - 1)} class="mobile-link">
             ← {activeYear - 1}
           </a>
         )
@@ -29,7 +41,7 @@ function abbreviateYear(year: number) {
           activeYear === year ? (
             <div class="active">{year}</div>
           ) : (
-            <a href={`/${year}/en`} class="desktop-link">
+            <a href={getPath(year)} class="desktop-link">
               {abbreviateYear(year)}
             </a>
           )
@@ -37,7 +49,7 @@ function abbreviateYear(year: number) {
       }
       {
         hasNextYear && (
-          <a href={`/${activeYear + 1}/en`} class="mobile-link">
+          <a href={getPath(activeYear + 1)} class="mobile-link">
             {activeYear + 1}  →
           </a>
         )
