@@ -2,15 +2,16 @@
 import { getCollection } from "astro:content";
 
 import TeamMember from "~/components/team-member.astro";
-import type { Language, LanguageCode } from "~/schema";
+import { useCommonTranslations } from "~/i18n/utils";
+import type { LanguageCode } from "~/schema";
 import { getContributorsByYear } from "~/settings/contributors-by-year";
 
 export interface Props {
   year: number;
   language: LanguageCode;
-  availableLanguages: Language[];
 }
-const { year, language, availableLanguages } = Astro.props;
+const { year, language } = Astro.props;
+const t = await useCommonTranslations(language);
 
 const contributors = await getCollection("contributors");
 
@@ -18,7 +19,7 @@ const thisYearContributors = getContributorsByYear(year);
 
 function getContributorByUserName(userName: string) {
   const found = contributors.find(
-    (member) => member.data.userName === userName
+    (member) => member.data.userName === userName,
   );
   if (!found) {
     throw new Error(`Contributor not found: ${userName}`);
@@ -26,99 +27,60 @@ function getContributorByUserName(userName: string) {
   return found;
 }
 
-const translations = {
-  ja: "Japanese version",
-  fr: "French version",
-  zh: "Chinese (simplified) version",
-  es: "Spanish version",
-  id: "Bahasa Indonesia",
-  ru: "Russian version",
-  ko: "Korean version",
-};
+const { authors, translators } = thisYearContributors;
 
-// TODO type correctly language parameters
-const thisYearTranslators =
-  thisYearContributors.translators?.[
-    language as keyof typeof translations
-  ]?.map(getContributorByUserName) || [];
-
-const thisYearAuthors = thisYearContributors.authors.map(
-  getContributorByUserName
-);
+// Translators come first: on small screens they are shown above the authors
+const groups = [
+  { key: "translators", userNames: translators[language] ?? [] },
+  { key: "authors", userNames: authors },
+]
+  .filter(({ userNames }) => userNames.length > 0)
+  .map(({ key, userNames }) => ({
+    key,
+    members: userNames.map(getContributorByUserName),
+  }));
 ---
 
-<section>
-  <div class="container small-container">
-    {
-      thisYearTranslators.length > 0 && (
-        <div>
-          <p class="member-list-header">
-            {translations[language as keyof typeof translations]}
-          </p>
-          <div class="translator-list">
-            {thisYearTranslators.map((translator) => (
-              <TeamMember member={translator} />
-            ))}
-          </div>
-        </div>
-      )
-    }
-    <div>
-      <p class="member-list-header">Built by</p>
-      <div class="translator-list">
-        {thisYearAuthors.map((author) => <TeamMember member={author} />)}
+<section class="container small-container">
+  {
+    groups.map(({ key, members }) => (
+      <div class={key}>
+        <h2>{t(`credits.${key}`)}</h2>
+        {members.map((member) => (
+          <TeamMember member={member} />
+        ))}
       </div>
-    </div>
-    {
-      availableLanguages.length > 1 && (
-        <div class="available-languages">
-          <p class="member-list-header">Available Translations</p>
-          {availableLanguages
-            .filter((lang) => lang.code !== language)
-            .map((lang) => (
-              <p>
-                <a href={`/${year}/${lang.code}`}>{lang.text}</a>
-              </p>
-            ))}
-        </div>
-      )
-    }
-  </div>
+    ))
+  }
 </section>
 
 <style>
   section {
-    padding: 2rem 0;
-    background-color: #b94100;
-    background: linear-gradient(135deg, #ed8518, #e75f16, #b94100);
-    color: rgba(255, 255, 255, 0.6);
-  }
-
-  section .container {
-    display: flex;
-    flex-direction: column;
+    display: grid;
     gap: 2rem;
-    padding: 0 1rem;
+    padding: 0.5rem 1rem 3rem;
   }
 
-  @media (min-width: 750px) {
-    .container {
-      padding: 0rem;
+  h2 {
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--grey3);
+    font-size: 1.1rem;
+  }
+
+  @media (min-width: 600px) {
+    section {
+      grid-auto-columns: minmax(0, 1fr);
+      grid-auto-flow: column;
+    }
+    .authors {
+      order: -1;
     }
   }
-  a {
-    color: #fbf3ef;
-  }
-  a:hover {
-    color: #fbf3ef;
-    text-decoration: underline;
-  }
-  .member-list-header {
-    color: rgba(255, 255, 255, 0.95);
-    margin-top: 0;
-    text-align: left;
-    font-size: 1.4rem;
-    padding-bottom: 0.5rem;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+
+  @media (min-width: 650px) {
+    section {
+      padding-inline: 0;
+    }
   }
 </style>

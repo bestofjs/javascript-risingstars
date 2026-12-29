@@ -1,0 +1,111 @@
+---
+interface Props {
+  label: string;
+}
+
+const { label } = Astro.props;
+---
+
+<details data-edition-dropdown>
+  <summary class="edition-control" aria-label={label}>
+    <slot name="label" />
+    <svg class="chevron" width="20" height="20" aria-hidden="true">
+      <use href="/sprite.svg#chevron-down-icon"></use>
+    </svg>
+  </summary>
+  <ul>
+    <slot />
+  </ul>
+</details>
+
+<script>
+  const dropdowns = document.querySelectorAll<HTMLDetailsElement>(
+    "[data-edition-dropdown]",
+  );
+
+  for (const dropdown of dropdowns) {
+    function closeWhenOutside(event: Event) {
+      if (dropdown.open && !event.composedPath().includes(dropdown)) {
+        dropdown.open = false;
+      }
+    }
+
+    document.addEventListener("click", closeWhenOutside);
+    document.addEventListener("focusin", closeWhenOutside);
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && dropdown.open) {
+        if (dropdown.contains(document.activeElement)) {
+          dropdown.querySelector("summary")?.focus();
+        }
+        dropdown.open = false;
+      }
+    });
+  }
+</script>
+
+<style>
+  details {
+    position: relative;
+    max-width: 100%;
+  }
+
+  summary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding-inline: 0.75rem;
+    list-style: none;
+    cursor: pointer;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  details[open] .chevron {
+    transform: rotate(180deg);
+  }
+
+  ul {
+    position: absolute;
+    z-index: 5;
+    top: calc(100% + 0.25rem);
+    inset-inline-end: 0;
+    width: max-content;
+    min-width: 100%;
+    max-width: calc(100vw - 1.5rem);
+    max-height: min(28rem, 65vh);
+    overflow-y: auto;
+    margin: 0;
+    padding: 0.25rem;
+    list-style: none;
+    text-align: center;
+    background: var(--white);
+    border: 1px solid var(--grey3);
+    border-radius: 4px;
+    box-shadow: 0 4px 12px rgb(0 0 0 / 15%);
+  }
+
+  ul :global(a),
+  ul :global([aria-current="page"]) {
+    display: block;
+    padding: 0.5rem 0.75rem;
+    border-radius: 2px;
+  }
+
+  ul :global(a:not([aria-current="page"]):hover) {
+    background: var(--bg-color);
+  }
+
+  ul :global([aria-current="page"]) {
+    background: var(--active-color);
+    color: var(--white);
+  }
+
+  ul :global(a:focus-visible) {
+    outline: 2px solid var(--text-color);
+    outline-offset: 2px;
+  }
+</style>

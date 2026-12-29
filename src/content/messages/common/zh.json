@@ -1,4 +1,22 @@
 {
+  "edition": {
+    "years": "年度榜单",
+    "language": "语言",
+    "selectYear": "切换年度榜单（{{year}} 年）",
+    "previousYear": "上一年度榜单（{{year}} 年）",
+    "nextYear": "下一年度榜单（{{year}} 年）",
+    "noPreviousYear": "无上一年度榜单",
+    "noNextYear": "无下一年度榜单"
+  },
+  "credits": {
+    "authors": "制作",
+    "translators": "翻译"
+  },
+  "footer": {
+    "about": "JavaScript Rising Stars 根据项目每年新增的 GitHub 星标数进行排名，数据来自 Best of JS。",
+    "trends": "在 Best of JS 上查看趋势",
+    "hosting": "由 {{provider}} 提供托管"
+  },
   "newsletter": {
     "title": "订阅每周最新 JS 排名",
     "text": "在下面订阅 {{link}} 周刊，就能每周收到最新最流行的 JavaScript 项目发展趋势独家报告",

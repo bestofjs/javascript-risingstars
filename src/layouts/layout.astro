@@ -11,9 +11,10 @@ import type { LanguageCode } from "~/schema";
 export interface Props {
   year: number;
   language: LanguageCode;
+  preloadImage?: string;
 }
 
-const { year, language } = Astro.props;
+const { year, language, preloadImage } = Astro.props;
 
 const { t } = await useTranslations(language, year);
 
@@ -42,7 +43,7 @@ const imageURL = `${rootURL}/img/${year}/${language}/rising-stars.png`; // Twitt
     <meta property="og:image" content={imageURL} />
     <meta name="twitter:image:src" content={imageURL} />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preload" as="image" href={`/img/${year}/banner.png`} />
+    {preloadImage && <link rel="preload" as="image" href={preloadImage} />}
   </head>
   <body class={`year${year}`}>
     <slot />
@@ -58,6 +59,7 @@ const imageURL = `${rootURL}/img/${year}/${language}/rising-stars.png`; // Twitt
         --main-block-spacing: 40px;
 
         --orange: #cc4700;
+        --edition-gradient: linear-gradient(135deg, #ed8518, #e75f16, #b94100);
         --linkColor: #c2410c;
         --activeLinkColor: #e65000;
 
