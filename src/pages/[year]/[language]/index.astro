@@ -1,10 +1,8 @@
 ---
 import Layout from "~/layouts/layout.astro";
-import Header from "~/components/header/header.astro";
-import Banner from "~/components/top-banner.astro";
+import EditionHero from "~/components/edition-hero.astro";
 import Introduction from "~/components/introduction.astro";
 import TableOfContent from "~/components/table-of-content.astro";
-import YearNavigator from "~/components/year-navigator.astro";
 import Category from "~/components/category.astro";
 import Conclusion from "~/components/conclusion.astro";
 import ContributorsSection from "~/components/contributors-section.astro";
@@ -41,12 +39,17 @@ const { categories, projectsBySlug, projectsByTag } = await fetchPageProps(
 const hasRankings = projectsBySlug.size > 0;
 const { t } = await useTranslations(language, year);
 const topCategoryCount = 8; // categories loaded eagerly
+const bannerUrl = `/img/${year}/banner.png`;
 ---
 
-<Layout year={year} language={language}>
-  <Header year={year} language={language!} availableLanguages={languages} />
-  <YearNavigator year={year} allYears={allYears} />
-  <Banner year={year} language={language} />
+<Layout year={year} language={language} preloadImage={bannerUrl}>
+  <EditionHero
+    year={year}
+    language={language}
+    allYears={allYears}
+    availableLanguages={languages}
+    bannerUrl={bannerUrl}
+  />
   {
     hasRankings ? (
       <>
@@ -93,12 +96,8 @@ const topCategoryCount = 8; // categories loaded eagerly
       </div>
     )
   }
-  <ContributorsSection
-    year={year}
-    language={language}
-    availableLanguages={languages}
-  />
-  <Footer />
+  <ContributorsSection year={year} language={language} />
+  <Footer year={year} language={language} availableLanguages={languages} />
 </Layout>
 
 <HtmxStyles />

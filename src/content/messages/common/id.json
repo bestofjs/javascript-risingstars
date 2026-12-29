@@ -1,4 +1,22 @@
 {
+  "edition": {
+    "years": "Edisi",
+    "language": "Bahasa",
+    "selectYear": "Ganti edisi ({{year}})",
+    "previousYear": "Edisi sebelumnya, {{year}}",
+    "nextYear": "Edisi berikutnya, {{year}}",
+    "noPreviousYear": "Tidak ada edisi sebelumnya",
+    "noNextYear": "Tidak ada edisi berikutnya"
+  },
+  "credits": {
+    "authors": "Dibuat oleh",
+    "translators": "Diterjemahkan oleh"
+  },
+  "footer": {
+    "about": "JavaScript Rising Stars mengurutkan proyek berdasarkan jumlah bintang yang diperoleh di GitHub setiap tahun, menggunakan data dari Best of JS.",
+    "trends": "Jelajahi tren di Best of JS",
+    "hosting": "Dihosting oleh {{provider}}"
+  },
   "newsletter": {
     "title": "Dapatkan rangking JS paling baru di inbox setiap minggu",
     "text": "Daftar untuk newsletter {{link}} dan anda akan menerima statistik eksklusif tentang proyek JavaScript paling populer setiap minggunya.",

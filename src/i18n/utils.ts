@@ -2,6 +2,23 @@ import { getEntry } from "astro:content";
 import { flatten } from "flat";
 import { createInstance } from "i18next";
 import invariant from "tiny-invariant";
+import type { LanguageCode } from "~/schema";
+
+export async function useCommonTranslations(language: LanguageCode) {
+  const english = await loadCommonMessages("en");
+  const messages =
+    language === "en" ? english : await loadCommonMessages(language);
+  const i18n = createInstance();
+  await i18n.init({
+    lng: language,
+    fallbackLng: "en",
+    resources: {
+      [language]: { translation: messages },
+      en: { translation: english },
+    },
+  });
+  return i18n.t;
+}
 
 export async function useTranslations(language: string, year: number) {
   const messages = await loadAllMessages(language, year);
@@ -31,16 +48,16 @@ async function loadAllMessages(language: string, year: number) {
     specificMessages,
     `No messages found for year ${year} and language ${language}`,
   );
-  const commonMessages = await getEntry("messages", "common/" + language);
-  invariant(
-    commonMessages,
-    `No common messages found for language ${language}`,
-  );
-
   const messages = flatten({
-    common: commonMessages.data,
+    common: await loadCommonMessages(language),
     ...specificMessages.data,
   });
 
   return messages;
+}
+
+async function loadCommonMessages(language: string) {
+  const entry = await getEntry("messages", "common/" + language);
+  invariant(entry, `No common messages found for language ${language}`);
+  return entry.data;
 }

@@ -1,4 +1,22 @@
 {
+  "edition": {
+    "years": "Editions",
+    "language": "Language",
+    "selectYear": "Change edition ({{year}})",
+    "previousYear": "Previous edition, {{year}}",
+    "nextYear": "Next edition, {{year}}",
+    "noPreviousYear": "No previous edition",
+    "noNextYear": "No next edition"
+  },
+  "credits": {
+    "authors": "Built by",
+    "translators": "Translated by"
+  },
+  "footer": {
+    "about": "JavaScript Rising Stars ranks projects by the GitHub stars they gained each year, using data from Best of JS.",
+    "trends": "Explore trends on Best of JS",
+    "hosting": "Powered by {{provider}}"
+  },
   "newsletter": {
     "title": "Get the latest JS rankings in your inbox every week",
     "text": "Sign up for {{link}}'s newsletter, and you'll receive exclusive stats about the most popular JavaScript projects each week.",
