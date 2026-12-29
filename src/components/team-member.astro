@@ -8,7 +8,7 @@ export interface Props {
 const { member } = Astro.props;
 
 function getAvatarURL(userId: number) {
-  const size = 75;
+  const size = 96; // displayed at 48px, doubled for high-density screens
   return `https://avatars0.githubusercontent.com/u/${userId}?v=3&s=${size}`;
 }
 
@@ -19,13 +19,13 @@ const { Content } = await render(member);
 ---
 
 <div class="contributor">
-  <a href={url} aria-label={name}>
+  <a href={url} class="avatar-link" tabindex="-1" aria-hidden="true">
     <img
       class="avatar"
       src={avatarURL}
-      width="75"
-      height="75"
-      alt={name}
+      width="48"
+      height="48"
+      alt=""
       loading="lazy"
     />
   </a>
@@ -43,56 +43,52 @@ const { Content } = await render(member);
 </div>
 
 <style>
-  a,
-  .bio :global(a) {
-    color: #fbf3ef;
-    cursor: pointer;
-  }
-  a:hover,
-  .bio :global(a:hover) {
-    color: #fbf3ef;
-    text-decoration: underline;
-  }
-
   .contributor {
     display: flex;
-    align-items: center;
-    padding: 1rem 0;
-    border-bottom: 1px dashed rgba(255, 255, 255, 0.2);
+    align-items: flex-start;
+    gap: 0.75rem;
   }
-  .contributor:first-child {
-    padding-top: 0;
-  }
-  .contributor:last-child {
-    border-bottom-width: 0;
-    padding-bottom: 0;
+  .contributor + .contributor {
+    margin-top: 1rem;
   }
 
-  .contributor:hover .name {
-    color: white;
-  }
   .contributor-body {
-    padding-left: 1rem;
-    color: rgba(255, 255, 255, 0.8);
+    min-width: 0;
+    overflow-wrap: anywhere;
   }
 
   .header {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 10px;
-    margin-bottom: 0.5rem;
+    gap: 4px 10px;
   }
 
   .name {
-    color: rgba(255, 255, 255, 0.95);
-    display: block;
-    font-size: 1.25rem;
+    font-size: 1.1rem;
+  }
+
+  .bio {
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+  .bio :global(p) {
+    margin: 0;
+  }
+
+  .contributor a:hover {
+    text-decoration: underline;
+  }
+
+  .avatar-link {
+    flex: none;
   }
   .avatar {
-    background-color: white;
     display: block;
-    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    background-color: white;
   }
+
   .badge {
     background-color: #01754f;
     color: white;

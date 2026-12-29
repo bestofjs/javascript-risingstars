@@ -79,3 +79,7 @@ File system overview:
     ├── 2024
     └── common
 ```
+
+## Images
+
+To generate the banner and the social images of an edition, see [docs/generate-images.md](docs/generate-images.md).

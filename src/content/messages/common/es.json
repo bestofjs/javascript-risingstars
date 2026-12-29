@@ -1,4 +1,22 @@
 {
+  "edition": {
+    "years": "Ediciones",
+    "language": "Idioma",
+    "selectYear": "Cambiar de edición ({{year}})",
+    "previousYear": "Edición anterior, {{year}}",
+    "nextYear": "Edición siguiente, {{year}}",
+    "noPreviousYear": "No hay edición anterior",
+    "noNextYear": "No hay edición siguiente"
+  },
+  "credits": {
+    "authors": "Creado por",
+    "translators": "Traducido por"
+  },
+  "footer": {
+    "about": "JavaScript Rising Stars clasifica los proyectos según las estrellas que ganan en GitHub cada año, con datos de Best of JS.",
+    "trends": "Explorar las tendencias en Best of JS",
+    "hosting": "Alojado en {{provider}}"
+  },
   "newsletter": {
     "title": "Recibe los últimos rankings de JavaScript en tu email cada semana",
     "text": "Date de alta en la newsletter de {{link}} y recibirás estadísticas exclusivas sobre los proyectos más populares de JavaScript cada semana.",

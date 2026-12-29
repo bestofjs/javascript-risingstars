@@ -25,13 +25,17 @@ const { year, language } = parsePageParams(Astro.params);
 const { projectsByTag } = await fetchPageProps(year, language);
 
 const projects = projectsByTag["all"];
+// The main ranking of 2016 is too short to fill the banner: complete it with the other categories
+const bannerProjects = [...projects, ...Object.values(projectsByTag).flat()];
 ---
 
 <Layout year={year} language={language}>
   <main>
     <h1>Design components - {year}/{language}</h1>
-    <h2>Background banner</h2>
-    <BackgroundImage projects={projects} />
+    <h2>Background banner (1200 × 240)</h2>
+    <div class="banner-preview">
+      <BackgroundImage projects={bannerProjects} />
+    </div>
     <hr />
     <h2>Social Image (1280x640)</h2>
     <SocialImage year={year} language={language} projects={projects} />
@@ -42,6 +46,10 @@ const projects = projectsByTag["all"];
   main {
     max-width: 1280px;
     margin: 0 auto;
+  }
+  .banner-preview {
+    width: fit-content;
+    background: var(--edition-gradient);
   }
   hr {
     margin: 2rem 0;
