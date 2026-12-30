@@ -3,8 +3,8 @@ id: introduction
 language: zh
 ---
 
-JavaScript Rising Stars is 10 years old, and this is the 11th edition! 🎂
+《JavaScript 明日之星》十岁啦！这里是第 11 期！🎂
 
-In 2016, {vuejs} won our first edition with 26,000 stars. In 2026, the year of AI agents, {openclaw} gained nearly 400,000!
+在 2016 年，{vuejs} 带着 26000 个星标夺得了首期桂冠！在 2026 年，AI 智能体之年，{openclaw} 获得了几乎 40 万星标！
 
-That is about 7 times more than {remotion}, the top project outside AI. To keep the Overall ranking meaningful, AI projects are now only in the AI ranking, just after it, extended to 30 projects.
+这个数字大约是非 AI 类别中顶级项目 {remotion} 的 7 倍。为了让总榜保持参考价值，AI 项目现在只出现在 AI 榜单中；该榜单紧随总榜之后，并已扩充至 30 个项目。
