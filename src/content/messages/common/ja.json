@@ -1,4 +1,22 @@
 {
+  "edition": {
+    "years": "年別ランキング",
+    "language": "言語",
+    "selectYear": "表示する年を変更（{{year}}年）",
+    "previousYear": "前の年（{{year}}年）",
+    "nextYear": "次の年（{{year}}年）",
+    "noPreviousYear": "前の年のランキングはありません",
+    "noNextYear": "次の年のランキングはありません"
+  },
+  "credits": {
+    "authors": "制作",
+    "translators": "翻訳"
+  },
+  "footer": {
+    "about": "JavaScript Rising Stars は、Best of JS のデータをもとに、GitHub スターの年間増加数でプロジェクトをランキングしています。",
+    "trends": "Best of JS でトレンドを見る",
+    "hosting": "ホスティングは {{provider}}"
+  },
   "newsletter": {
     "title": "最新のJSランキングを毎週配信します。",
     "text": "{{link}} ニュースレターに登録すると、いまもっとも熱い JavaScript プロジェクトをウィークリーでお届けします。",

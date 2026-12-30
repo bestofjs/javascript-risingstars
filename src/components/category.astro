@@ -3,6 +3,7 @@ import { useTranslations } from "~/i18n/utils";
 import type { Category, LanguageCode, RawProject } from "~/schema";
 
 import ProjectList from "./project-list.astro";
+import RankingPills from "./ranking-pills.astro";
 import TranslatedBlock from "./translated-block.astro";
 import Guest from "./guest.astro";
 import ExpertStory from "./expert-story.astro";
@@ -23,12 +24,14 @@ const {
   limit = 5,
   guest,
   expertStories,
+  pills,
 } = category;
 
 const key = tag.replace(/-/gi, "");
 const { t } = await useTranslations(language, year);
 
 const topProjects = projects.slice(0, limit);
+const hasPills = Boolean(pills && pills.length > 0 && projects.length > 0);
 
 const hasComment = !availableComments || availableComments.includes(language);
 ---
@@ -50,41 +53,70 @@ const hasComment = !availableComments || availableComments.includes(language);
     <div class:list={hasComment ? "two-columns-layout" : "one-column-layout"}>
       <div class="rankings">
         {
-          topProjects.length > 0 ? (
-            <ProjectList
-              projects={topProjects}
-              language={language}
-              year={year}
-              openFirstProject={tag === "all"}
-              starDeltaReference={topProjects[0].delta}
-            />
+          hasPills ? (
+            <ranking-filter data-limit={limit}>
+              <RankingPills
+                projects={projects}
+                pills={pills!}
+                language={language}
+                year={year}
+              />
+              <ProjectList
+                projects={projects}
+                pills={pills}
+                visibleCount={limit}
+                language={language}
+                year={year}
+                openFirstProject={tag === "all"}
+                starDeltaReference={projects[0].delta}
+              />
+              {projects.length > limit && (
+                <button
+                  type="button"
+                  class="button show-more-button"
+                  data-show-more
+                >
+                  {t("common.view_project.show_more", {
+                    defaultValue: "SHOW MORE",
+                  })}
+                </button>
+              )}
+            </ranking-filter>
           ) : (
-            <p>
-              {t("categories.empty", {
-                defaultValue: "No projects are available for this category.",
-              })}
-            </p>
-          )
-        }
+            <>
+              {topProjects.length > 0 ? (
+                <ProjectList
+                  projects={topProjects}
+                  language={language}
+                  year={year}
+                  openFirstProject={tag === "all"}
+                  starDeltaReference={topProjects[0].delta}
+                />
+              ) : (
+                <p>
+                  {t("categories.empty", {
+                    defaultValue: "No projects are available for this category.",
+                  })}
+                </p>
+              )}
 
-        {
-          projects.length > limit && (
-            <button
-              type="button"
-              class="button show-more-button"
-              hx-get={`/${year}/${language}/${tag}`}
-              hx-select=".extra-projects"
-              hx-trigger="click"
-              hx-target="this"
-              hx-swap="outerHTML"
-            >
-              {
-                t("common.view_project.show_more", {
-                  defaultValue: "SHOW MORE",
-                })
-              }
-              <LoadingIndicator />
-            </button>
+              {projects.length > limit && (
+                <button
+                  type="button"
+                  class="button show-more-button"
+                  hx-get={`/${year}/${language}/${tag}`}
+                  hx-select=".extra-projects"
+                  hx-trigger="click"
+                  hx-target="this"
+                  hx-swap="outerHTML"
+                >
+                  {t("common.view_project.show_more", {
+                    defaultValue: "SHOW MORE",
+                  })}
+                  <LoadingIndicator />
+                </button>
+              )}
+            </>
           )
         }
       </div>
@@ -170,6 +202,9 @@ const hasComment = !availableComments || availableComments.includes(language);
   .header:hover .anchor {
     opacity: 1;
   }
+  ranking-filter {
+    display: block;
+  }
   .show-more-button {
     width: 100%;
     display: flex;
@@ -177,6 +212,9 @@ const hasComment = !availableComments || availableComments.includes(language);
     justify-content: center;
     gap: 4px;
     margin-top: 1rem;
+  }
+  .show-more-button[hidden] {
+    display: none;
   }
   .expert-stories {
     margin-top: calc(var(--spacing) * 2);

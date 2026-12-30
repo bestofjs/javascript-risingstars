@@ -1,0 +1,114 @@
+---
+import { useTranslations } from "~/i18n/utils";
+import type { Language, LanguageCode } from "~/schema";
+import LanguagePicker from "./language-picker.astro";
+import YearNavigator from "./year-navigator.astro";
+
+export interface Props {
+  language: LanguageCode;
+  year: number;
+  allYears: number[];
+  availableLanguages: Language[];
+  bannerUrl: string;
+}
+
+const { language, year, allYears, availableLanguages, bannerUrl } = Astro.props;
+const { t } = await useTranslations(language, year);
+const artwork = `url("${bannerUrl}")`;
+---
+
+<header class="hero">
+  <div class="hero-tools">
+    {
+      availableLanguages.length > 1 && (
+        <LanguagePicker
+          currentLanguage={language}
+          year={year}
+          languages={availableLanguages}
+        />
+      )
+    }
+  </div>
+  <div class="hero-artwork" style={{ "--edition-artwork": artwork }}>
+    <h1>{t("header.title")}</h1>
+  </div>
+  <YearNavigator year={year} allYears={allYears} language={language} />
+</header>
+
+<style>
+  .hero {
+    --edition-control-min-height: 44px;
+    display: grid;
+    gap: 8px;
+    padding-block: 12px 16px;
+    background: var(--edition-gradient);
+    color: white;
+  }
+
+  .hero-tools {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    max-width: 75rem;
+    min-height: var(--edition-control-min-height);
+    margin-inline: auto;
+    padding-inline: clamp(12px, 3vw, 24px);
+  }
+
+  .hero-artwork {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    max-width: 75rem;
+    min-height: clamp(9rem, 22vw, 13rem);
+    margin-inline: auto;
+    padding: 1.25rem 1rem;
+    background: var(--edition-artwork) left center / cover no-repeat;
+    text-align: center;
+  }
+
+  h1 {
+    max-width: 19ch;
+    font:
+      800 clamp(2rem, 6.5vw, 4.5rem) / 1.12 "Roboto Slab Variable",
+      Georgia,
+      serif;
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+    text-shadow: 0 2px #632306;
+  }
+
+  .hero :global(.edition-control) {
+    min-height: var(--edition-control-min-height);
+    border: 1px solid transparent;
+    border-radius: 4px;
+    background-color: #fff7eb;
+    color: #632306;
+    font:
+      400 1rem / 1.25 "Space Mono",
+      monospace;
+  }
+
+  .hero :global(.edition-control:hover:not(:disabled)) {
+    background-color: white;
+  }
+
+  .hero :global(.edition-control:focus-visible) {
+    outline: 2px solid #632306;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px white;
+  }
+
+  .hero :global(.edition-control:disabled) {
+    background-color: #48190440;
+    border-color: #fff7eb55;
+    color: #f3c3a3;
+  }
+
+  @media (min-width: 800px) {
+    .hero-artwork {
+      background-position: center;
+    }
+  }
+</style>
