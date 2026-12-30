@@ -52,7 +52,7 @@
     "tags": ["mobile", "react-native"],
     "limit": 10,
     "count": 10,
-    "availableComments": ["en"],
+    "availableComments": ["en", "zh"],
     "guest": "jamiebirch"
   },
   {
