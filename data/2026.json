@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30T07:31:37.545Z",
-  "count": 187,
+  "date": "2026-12-30T12:32:51.485Z",
+  "count": 186,
   "projects": [
     {
       "name": "OpenClaw",
@@ -937,7 +937,8 @@
       "tags": ["bun", "desktop"],
       "owner_id": 119625862,
       "created_at": "2024-02-28T03:18:15.000Z",
-      "url": "http://electrobun.dev"
+      "url": "http://electrobun.dev",
+      "icon": "electrobun.svg"
     },
     {
       "name": "Greensock",
@@ -952,7 +953,8 @@
       "tags": ["animation"],
       "owner_id": 2386673,
       "created_at": "2012-09-21T18:03:25.000Z",
-      "url": "https://gsap.com"
+      "url": "https://gsap.com",
+      "icon": "greensock.svg"
     },
     {
       "name": "Astro",
@@ -1381,6 +1383,33 @@
       "icon": "slidev.svg"
     },
     {
+      "name": "Exact",
+      "slug": "exact",
+      "full_name": "expo/exact",
+      "description": "Agent-native, Rust-based, high-performance way to build apps for web, iOS, Android, macOS, Windows, Linux and terminals",
+      "stars": 6559,
+      "delta": 6559,
+      "monthly": [
+        1128,
+        5431,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "tags": ["desktop", "mobile"],
+      "owner_id": 12504344,
+      "created_at": "2026-11-02T01:29:01.000Z",
+      "url": "https://exact.expo.dev/docs",
+      "icon": "expo-exact.svg"
+    },
+    {
       "name": "Lucide",
       "slug": "lucide",
       "full_name": "lucide-icons/lucide",
@@ -1392,19 +1421,6 @@
       "owner_id": 66879934,
       "created_at": "2020-06-08T15:36:21.000Z",
       "url": "https://lucide.dev"
-    },
-    {
-      "name": "Medusa",
-      "slug": "medusa",
-      "full_name": "medusajs/medusa",
-      "description": "The world's most flexible commerce platform for agents and developers",
-      "stars": 37964,
-      "delta": 6414,
-      "monthly": [430, 499, 516, 430, 589, 674, 752, 1243, 347, 308, 292, 334],
-      "tags": ["ecommerce", "self-hosted"],
-      "owner_id": 62591822,
-      "created_at": "2020-01-18T13:39:04.000Z",
-      "url": "https://medusajs.com"
     },
     {
       "name": "Canvas UI",
@@ -1503,19 +1519,6 @@
       "owner_id": 98495527,
       "created_at": "2021-12-14T20:05:30.000Z",
       "url": "https://hono.dev"
-    },
-    {
-      "name": "Wails",
-      "slug": "wails",
-      "full_name": "wailsapp/wails",
-      "description": "Build desktop applications using Go & Web Technologies",
-      "stars": 37467,
-      "delta": 5505,
-      "monthly": [230, 367, 478, 318, 443, 612, 476, 627, 390, 621, 407, 536],
-      "tags": ["desktop"],
-      "owner_id": 39746503,
-      "created_at": "2018-12-15T23:14:06.000Z",
-      "url": "https://wails.io"
     },
     {
       "name": "Cult UI",
@@ -1973,6 +1976,32 @@
       "icon": "turborepo.svg"
     },
     {
+      "name": "NitroUI",
+      "slug": "nitro-ui",
+      "full_name": "margelo/nitro-ui",
+      "description": "Build native iOS and Android apps with React and TypeScript",
+      "stars": 2074,
+      "delta": 2074,
+      "monthly": [
+        2069,
+        4,
+        1,
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "tags": ["mobile", "react-native"],
+      "owner_id": 91980534,
+      "created_at": "2026-09-16T18:33:39.000Z",
+      "url": "https://nitro-ui.com"
+    },
+    {
       "name": "Vitest",
       "slug": "vitest",
       "full_name": "vitest-dev/vitest",
@@ -2304,7 +2333,8 @@
       "tags": ["animation", "vue"],
       "owner_id": 48634587,
       "created_at": "2025-07-07T18:48:50.000Z",
-      "url": "https://vue-bits.dev/"
+      "url": "https://vue-bits.dev/",
+      "icon": "vue-bits.svg"
     },
     {
       "name": "Gea",
@@ -2576,19 +2606,6 @@
       "owner_id": 55102317,
       "created_at": "2020-01-30T13:48:54.000Z",
       "url": "https://wasp.sh"
-    },
-    {
-      "name": "Hermes",
-      "slug": "hermes",
-      "full_name": "meta/hermes",
-      "description": " A small and lightweight JavaScript engine optimized for running React Native on Android",
-      "stars": 11505,
-      "delta": 804,
-      "monthly": [37, 62, 75, 53, 50, 44, 84, 87, 146, 61, 33, 72],
-      "tags": ["react-native", "runtime"],
-      "owner_id": 69631,
-      "created_at": "2018-10-22T19:13:00.000Z",
-      "icon": "hermes.svg"
     },
     {
       "name": "Nano stores",
