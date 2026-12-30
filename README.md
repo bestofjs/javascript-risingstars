@@ -43,7 +43,7 @@ Special thanks:
 
 ## How to contribute?
 
-Requirements: [PNPM](https://pnpm.io/), Node.js 22+
+Requirements: Node.js 24+, [PNPM](https://pnpm.io/) 12 (version set by the `packageManager` field in `package.json`)
 
 - Clone the repo
 - Install the dependencies: `pnpm install`
@@ -79,3 +79,7 @@ File system overview:
     ├── 2024
     └── common
 ```
+
+## Images
+
+To generate the banner and the social images of an edition, see [docs/generate-images.md](docs/generate-images.md).

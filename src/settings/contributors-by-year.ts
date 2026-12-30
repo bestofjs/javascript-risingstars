@@ -1,9 +1,12 @@
-import { z } from "astro:content";
+import { z } from "astro/zod";
 import { languageCodeSchema } from "../schema";
 
 const yearContributorsSchema = z.object({
   authors: z.array(z.string()),
-  translators: z.record(languageCodeSchema, z.array(z.string()).optional()),
+  translators: z.partialRecord(
+    languageCodeSchema,
+    z.array(z.string()).optional(),
+  ),
 });
 
 export const byYear: { [year: string]: unknown } = {

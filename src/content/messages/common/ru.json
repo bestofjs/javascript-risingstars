@@ -1,4 +1,22 @@
 {
+  "edition": {
+    "years": "Выпуски",
+    "language": "Язык",
+    "selectYear": "Выбрать выпуск ({{year}})",
+    "previousYear": "Предыдущий выпуск, {{year}}",
+    "nextYear": "Следующий выпуск, {{year}}",
+    "noPreviousYear": "Нет предыдущего выпуска",
+    "noNextYear": "Нет следующего выпуска"
+  },
+  "credits": {
+    "authors": "Авторы",
+    "translators": "Перевод"
+  },
+  "footer": {
+    "about": "JavaScript Rising Stars ранжирует проекты по числу звёзд, полученных на GitHub за год, на основе данных Best of JS.",
+    "trends": "Посмотреть тренды на Best of JS",
+    "hosting": "Хостинг на {{provider}}"
+  },
   "newsletter": {
     "title": "Еженедельные рейтинги JS-проектов на вашей почте",
     "text": "Подпишитесь на рассылку {{link}}, чтобы каждую неделю получать эксклюзивную статистику самых популярных JavaScript-проектов.",

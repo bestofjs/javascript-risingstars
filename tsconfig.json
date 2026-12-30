@@ -6,7 +6,7 @@
     "strictNullChecks": true,
     "jsx": "react-jsx",
     "jsxImportSource": "preact",
-    "baseUrl": ".",
+    "types": ["node"],
     "paths": {
       "~/*": ["./src/*"]
     }

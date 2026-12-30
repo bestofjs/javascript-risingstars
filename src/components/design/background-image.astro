@@ -1,4 +1,5 @@
 ---
+import { uniqBy } from "es-toolkit";
 import type { RawProject } from "~/schema";
 import ProjectAvatarGrid from "./project-avatar-grid.astro";
 
@@ -8,21 +9,31 @@ export interface Props {
 
 const { projects } = Astro.props;
 
-const size = 75;
-const columns = 16;
-const rows = 4;
-const width = columns * size + "px";
-const height = rows * size + "px";
+const size = 64;
+const rows = 3;
+const distinctProjects = uniqBy(
+  projects,
+  ({ icon, owner_id }) => icon || owner_id,
+);
+const columns = Math.min(16, Math.ceil(distinctProjects.length / 2) * 2);
+const bannerProjects = distinctProjects.slice(0, (columns * rows) / 2);
 ---
 
-<div
-  style={{
-    width,
-    height,
-    position: "relative",
-    overflow: "hidden",
-    backgroundColor: "rgba(230, 80, 0, 0.9)",
-  }}
->
-  <ProjectAvatarGrid projects={projects} columns={columns} size={size} />;
+<div class="background-banner">
+  <div style={{ width: `${columns * size}px` }}>
+    <ProjectAvatarGrid
+      projects={bannerProjects}
+      columns={columns}
+      size={size}
+    />
+  </div>
 </div>
+
+<style>
+  .background-banner {
+    display: grid;
+    place-items: center;
+    width: 1200px;
+    height: 240px;
+  }
+</style>

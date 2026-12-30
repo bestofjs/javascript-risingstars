@@ -1,7 +1,7 @@
 ---
-// import "@fontsource-variable/roboto-slab";
-// import "@fontsource/space-mono";
-import { AstroFont } from "astro-font";
+import "@fontsource-variable/roboto-slab/index.css";
+import "@fontsource/space-mono/400.css";
+import "@fontsource/space-mono/400-italic.css";
 
 import "~/css/button.css";
 import "~/css/dropdown.css";
@@ -11,9 +11,10 @@ import type { LanguageCode } from "~/schema";
 export interface Props {
   year: number;
   language: LanguageCode;
+  preloadImage?: string;
 }
 
-const { year, language } = Astro.props;
+const { year, language, preloadImage } = Astro.props;
 
 const { t } = await useTranslations(language, year);
 
@@ -30,7 +31,11 @@ const imageURL = `${rootURL}/img/${year}/${language}/rising-stars.png`; // Twitt
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#e75f16" />
     <meta name="generator" content={Astro.generator} />
     <title>{title}</title>
     <meta property="og:title" content={title} />
@@ -42,31 +47,7 @@ const imageURL = `${rootURL}/img/${year}/${language}/rising-stars.png`; // Twitt
     <meta property="og:image" content={imageURL} />
     <meta name="twitter:image:src" content={imageURL} />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preload" as="image" href={`/img/${year}/banner.png`} />
-    <AstroFont
-      config={[
-        {
-          src: [],
-          name: "Roboto Slab",
-          googleFontsURL:
-            "https://fonts.googleapis.com/css?family=Roboto+Slab:300,400,700",
-          preload: true,
-          display: "swap",
-          selector: "body",
-          fallback: "sans-serif",
-        },
-        {
-          src: [],
-          name: "Space Mono",
-          googleFontsURL:
-            "https://fonts.googleapis.com/css?family=Space+Mono:400,400i",
-          preload: true,
-          display: "swap",
-          selector: "body",
-          fallback: "sans-serif",
-        },
-      ]}
-    />
+    {preloadImage && <link rel="preload" as="image" href={preloadImage} />}
   </head>
   <body class={`year${year}`}>
     <slot />
@@ -82,6 +63,7 @@ const imageURL = `${rootURL}/img/${year}/${language}/rising-stars.png`; // Twitt
         --main-block-spacing: 40px;
 
         --orange: #cc4700;
+        --edition-gradient: linear-gradient(135deg, #ed8518, #e75f16, #b94100);
         --linkColor: #c2410c;
         --activeLinkColor: #e65000;
 
@@ -134,7 +116,7 @@ const imageURL = `${rootURL}/img/${year}/${language}/rising-stars.png`; // Twitt
         font-size: 14px;
         background-color: var(--bg-color);
         color: #541600;
-        font-family: "Roboto Slab", sans-serif;
+        font-family: "Roboto Slab Variable", sans-serif;
         font-weight: 300;
         overflow-x: hidden;
       }

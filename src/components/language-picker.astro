@@ -1,0 +1,41 @@
+---
+import { useCommonTranslations } from "~/i18n/utils";
+import type { Language, LanguageCode } from "~/schema";
+import EditionDropdown from "./edition-dropdown.astro";
+
+export type Props = {
+  currentLanguage: LanguageCode;
+  year: number;
+  languages: Language[];
+};
+
+const { currentLanguage, year, languages } = Astro.props;
+const t = await useCommonTranslations(currentLanguage);
+const currentLabel =
+  languages.find(({ code }) => code === currentLanguage)?.text ??
+  currentLanguage;
+---
+
+<EditionDropdown label={`${t("edition.language")} (${currentLabel})`}>
+  <Fragment slot="label">
+    <svg width="20" height="20" aria-hidden="true">
+      <use href="/sprite.svg#globe-icon"></use>
+    </svg>
+    <span lang={currentLanguage}>{currentLabel}</span>
+  </Fragment>
+  {
+    languages.map(({ code, text }) => (
+      <li>
+        {code === currentLanguage ? (
+          <span lang={code} aria-current="page">
+            {text}
+          </span>
+        ) : (
+          <a href={`/${year}/${code}`} lang={code} hreflang={code}>
+            {text}
+          </a>
+        )}
+      </li>
+    ))
+  }
+</EditionDropdown>
