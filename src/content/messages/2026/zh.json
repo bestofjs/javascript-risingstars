@@ -38,12 +38,12 @@
     "component": "组件库"
   },
   "pills": {
-    "label": "Filter projects",
-    "all": "All",
-    "personal-agents": "Personal Agents",
-    "coding-agents": "Coding Agents",
-    "context-memory": "Context & Memory",
-    "orchestrators": "Orchestrators",
+    "label": "筛选项目",
+    "all": "全部",
+    "personal-agents": "个人智能体",
+    "coding-agents": "编码智能体",
+    "context-memory": "上下文和记忆",
+    "orchestrators": "编排器",
     "mcp": "MCP"
   },
   "social": {
