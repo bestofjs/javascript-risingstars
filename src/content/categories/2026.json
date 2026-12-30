@@ -4,7 +4,7 @@
     "limit": 10,
     "count": 50,
     "excludedTags": ["ai"],
-    "availableComments": []
+    "availableComments": ["en"]
   },
   {
     "key": "framework",
