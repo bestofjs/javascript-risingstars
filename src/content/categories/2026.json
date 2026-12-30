@@ -7,6 +7,21 @@
     "availableComments": ["en"]
   },
   {
+    "key": "ai",
+    "tags": ["ml", "ai"],
+    "limit": 10,
+    "count": 30,
+    "availableComments": ["en"],
+    "guest": "jherr",
+    "pills": [
+      { "key": "personal-agents", "tags": ["ai-assistant"] },
+      { "key": "coding-agents", "tags": ["ai-coding-agent"] },
+      { "key": "context-memory", "tags": ["ai-context"] },
+      { "key": "orchestrators", "tags": ["ai-orchestrator"] },
+      { "key": "mcp", "tags": ["mcp"] }
+    ]
+  },
+  {
     "key": "framework",
     "count": 15,
     "availableComments": []
@@ -30,23 +45,7 @@
     "tags": ["build", "lint", "formatter"],
     "limit": 5,
     "count": 10,
-    "availableComments": ["en"],
-    "guest": "slorber"
-  },
-  {
-    "key": "ai",
-    "tags": ["ml", "ai"],
-    "limit": 10,
-    "count": 30,
-    "availableComments": ["en"],
-    "guest": "jherr",
-    "pills": [
-      { "key": "personal-agents", "tags": ["ai-assistant"] },
-      { "key": "coding-agents", "tags": ["ai-coding-agent"] },
-      { "key": "context-memory", "tags": ["ai-context"] },
-      { "key": "orchestrators", "tags": ["ai-orchestrator"] },
-      { "key": "mcp", "tags": ["mcp"] }
-    ]
+    "availableComments": ["en"]
   },
   {
     "key": "mobile",

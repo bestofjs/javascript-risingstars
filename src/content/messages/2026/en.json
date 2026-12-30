@@ -13,7 +13,7 @@
   },
   "conclusion": "Conclusion",
   "categories": {
-    "all": "Most Popular Projects Overall",
+    "all": "Most Popular Projects Overall (excluding AI)",
     "framework": "Front-end Frameworks",
     "nodejsframework": "Back-end/Full-stack",
     "react": "React Ecosystem",

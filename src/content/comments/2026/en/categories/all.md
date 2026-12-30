@@ -3,6 +3,26 @@ id: all
 language: en
 ---
 
-[Pretext](https://github.com/chenglou/pretext) is a tiny TypeScript library by [Cheng Lou](https://x.com/_chenglou), a former React core team member, that measures and lays out multiline text without touching the DOM. It measures text once with canvas, then computes line breaks and heights with pure arithmetic, avoiding costly browser reflows. It supports nearly every writing system, from CJK to right-to-left Arabic and emoji.
+#### Overall winner: {remotion} 🏆
+
+{remotion} is not a newcomer. The repository was created in 2020 and [the first public version](https://www.remotion.dev/blog/introducing-remotion) came in February 2021, behind a simple idea: create videos by writing React code. A video is a React component that knows the current frame number, so you can use everything you already know: components, props, CSS, data from an API...
+
+So why did it win in 2026, with more than 57,000 stars in a single year? In January, the team published its official [Agent Skills](https://www.remotion.dev/docs/ai/skills): a set of instructions that teach coding agents such as Claude Code or Codex how to write good Remotion code. The same month, the project gained about 9,000 stars, its best month of the year.
+
+It makes sense: agents cannot use a traditional video editor easily, but they are good at writing React. Describe the video you want, let the agent write the components, preview the result and iterate. In November, the team wrote that skills had become ["the default way people make videos with Remotion"](https://www.remotion.dev/blog/make-videos-programmatically-interactively-and-agentically).
+
+The human is still in the loop: Remotion Studio became fully interactive this year. You can select, drag, trim and crop elements by hand when the agent does not get it right.
+
+Before you start, check the license: Remotion is free for individuals and companies of up to 3 people. Bigger companies need [a paid license](https://www.remotion.dev/docs/license/pricing).
+
+An idea from 2020 that found its perfect users six years later: not only React developers, but also their agents!
+
+**To be fair, there could have been another winner.** This ranking does not include AI projects, as they have their own category. {hyperframes}, launched in March, also creates videos from code, with plain HTML instead of React. It gained about 116,000 stars, twice as many as Remotion! With a different tag, it would be number 1 here.
+
+It was not an easy decision. The question we ask is: does the project still make sense without AI? Remotion does, developers used it for years before agents. You can use HyperFrames by hand too, but it was built for agents and it presents itself as an AI video editor. The line is thin, and we may have to draw it again next year.
+
+#### Number 2: {pretext}
+
+{pretext} is a tiny TypeScript library by [Cheng Lou](https://x.com/_chenglou), a former React core team member, that measures and lays out multiline text without touching the DOM. It measures text once with canvas, then computes line breaks and heights with pure arithmetic, avoiding costly browser reflows. It supports nearly every writing system, from CJK to right-to-left Arabic and emoji.
 
 What really made it go viral was the fun factor: since layout becomes just math, text can flow around anything that moves. Within days of the March launch, X was flooded with homemade animations, from the "Bad Apple" music video redrawn with paragraphs to a glowing dragon weaving through text. Every remix advertised the library, which gained about 16,000 stars in its first 24 hours. Check the [official demos](https://chenglou.me/pretext/) to see for yourself!
