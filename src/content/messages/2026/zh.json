@@ -37,6 +37,15 @@
     "chart": "图表库",
     "component": "组件库"
   },
+  "pills": {
+    "label": "Filter projects",
+    "all": "All",
+    "personal-agents": "Personal Agents",
+    "coding-agents": "Coding Agents",
+    "context-memory": "Context & Memory",
+    "orchestrators": "Orchestrators",
+    "mcp": "MCP"
+  },
   "social": {
     "text": "查看 JavaScript 生态的 2026 年全景概览"
   }
