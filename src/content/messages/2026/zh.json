@@ -13,7 +13,7 @@
   },
   "conclusion": "总结",
   "categories": {
-    "all": "最受瞩目",
+    "all": "最受瞩目（不含 AI）",
     "framework": "前端框架",
     "nodejsframework": "后端/全栈",
     "react": "React 生态",
