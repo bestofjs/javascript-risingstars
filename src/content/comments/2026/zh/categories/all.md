@@ -30,3 +30,11 @@ language: zh
 真正让它爆火的，是它足够好玩：因为布局被简化成了纯粹的数学计算，那么文字可以绕着任何移动的物体排版。
 
 在三月份发布的几天里，X 上就充斥着许多自制的动画，从重制的 《Bad Apple》视频到文本中穿梭的发光龙，每一次整活的“重置”都相当于给这个库打了广告。它在最初发布的 24 小时内狂揽 16000 星标。你可以亲自看一看它们的 [官方 Demo](https://chenglou.me/pretext/)。
+
+#### Number 3: {astryx}
+
+{astryx} is the design system that Meta used internally for eight years, [open-sourced in June](https://astryx.atmeta.com/blog/introducing-astryx): more than 150 React components, themes, templates, and a CLI that agents can use to find the right component and read its API. With {shadcnui}, you copy the components and own the code. With Astryx, you install a package and get the updates, but it's still in beta and requires React 19.
+
+Under the hood, it's built with {stylex}, also from Meta: you write your styles in JavaScript, and they are compiled to atomic CSS.
+
+So, are we entering the post-Tailwind CSS era? Not so fast! You don't have to write StyleX to use Astryx, and you can even [customize it with Tailwind classes](https://github.com/meta/astryx#readme). {tailwind-css} is still number 36 overall, with about 7,600 new stars, almost the same as last year, while StyleX gained about 1,600. The king will keep its crown for a long time, but it's good to see another approach getting attention.

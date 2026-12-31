@@ -24,7 +24,7 @@
   {
     "key": "framework",
     "count": 15,
-    "availableComments": ["en"]
+    "availableComments": ["en", "zh"]
   },
   {
     "key": "react",
@@ -39,7 +39,7 @@
     "tags": ["backend-framework", "fullstack"],
     "limit": 10,
     "count": 20,
-    "availableComments": ["en"]
+    "availableComments": ["en", "zh"]
   },
   {
     "key": "build",

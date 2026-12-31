@@ -3,7 +3,7 @@ id: introduction
 language: zh
 ---
 
-《JavaScript 明日之星》十岁啦！这里是第 11 期！🎂
+《JavaScript 明日之星》十岁啦！🎂
 
 在 2016 年，{vuejs} 带着 26000 个星标夺得了首期桂冠！在 2026 年，AI 智能体之年，{openclaw} 获得了几乎 40 万星标！
 
