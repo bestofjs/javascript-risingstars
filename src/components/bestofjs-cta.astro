@@ -1,0 +1,92 @@
+---
+import { useCommonTranslations } from "~/i18n/utils";
+import type { LanguageCode } from "~/schema";
+import { isCurrentYear } from "~/settings";
+import {
+  getBestOfJsMonthlyRankingsUrl,
+  getBestOfJsTrendingUrl,
+} from "~/utils/bestofjs-links";
+
+export interface Props {
+  year: number;
+  language: LanguageCode;
+}
+
+const { year, language } = Astro.props;
+const tCommon = await useCommonTranslations(language);
+const isCurrent = isCurrentYear(year);
+const nextYear = year + 1;
+
+const title = isCurrent
+  ? tCommon("next_race.title", { year: nextYear })
+  : tCommon("next_race.archive_title");
+const description = isCurrent
+  ? tCommon("next_race.description")
+  : tCommon("next_race.archive_description");
+
+const trendingUrl = getBestOfJsTrendingUrl();
+const monthlyUrl = getBestOfJsMonthlyRankingsUrl();
+---
+
+<div class="container small-container">
+  <div class="bestofjs-cta">
+    <h2>{title}</h2>
+    <p>{description}</p>
+    <div class="actions">
+      <a class="button primary-action" href={trendingUrl}>
+        {tCommon("next_race.trending_button")}
+        <span aria-hidden="true">→</span>
+      </a>
+      <a class="secondary-action" href={monthlyUrl}>
+        {tCommon("next_race.monthly_link")}
+        <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<style>
+  .bestofjs-cta {
+    margin: 2rem 0;
+    padding: 2rem;
+    border: 1px solid var(--border-color);
+    background: var(--white);
+  }
+  .bestofjs-cta h2 {
+    margin: 0 0 0.75rem;
+    font-size: 1.4rem;
+  }
+  .bestofjs-cta p {
+    margin: 0 0 1.25rem;
+    color: var(--text-color);
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem 1.5rem;
+  }
+  .primary-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: var(--active-color);
+    border-color: var(--active-color);
+    color: var(--white);
+  }
+  .primary-action:hover {
+    background: #a83b00;
+    border-color: #a83b00;
+    color: var(--white);
+  }
+  .secondary-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-family: "Space Mono", monospace;
+    font-size: 0.95rem;
+  }
+  .secondary-action:hover {
+    text-decoration: underline;
+  }
+</style>

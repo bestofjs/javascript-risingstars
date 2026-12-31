@@ -1,7 +1,14 @@
 ---
 import { useTranslations } from "~/i18n/utils";
-import type { Category, LanguageCode, RawProject } from "~/schema";
+import type { Category, LanguageCode, RawProject, Tag } from "~/schema";
+import {
+  getBestOfJsTrendingUrl,
+  getCategoryTagLink,
+  getPillTagLink,
+  getTagsByCode,
+} from "~/utils/bestofjs-links";
 
+import CategoryTrendingLinks from "./category-trending-links.astro";
 import ProjectList from "./project-list.astro";
 import RankingPills from "./ranking-pills.astro";
 import TranslatedBlock from "./translated-block.astro";
@@ -15,8 +22,9 @@ export interface Props {
   year: number;
   projects: RawProject[];
   category: Category;
+  tags: Tag[];
 }
-const { language, year, projects, category } = Astro.props;
+const { language, year, projects, category, tags } = Astro.props;
 const {
   availableComments,
   key: tag,
@@ -32,6 +40,9 @@ const { t } = await useTranslations(language, year);
 
 const topProjects = projects.slice(0, limit);
 const hasPills = Boolean(pills && pills.length > 0 && projects.length > 0);
+const tagsByCode = getTagsByCode(tags);
+const categoryTagLink = getCategoryTagLink(category, tagsByCode);
+const allCategoryUrl = tag === "all" ? getBestOfJsTrendingUrl() : undefined;
 
 const hasComment = !availableComments || availableComments.includes(language);
 ---
@@ -67,20 +78,40 @@ const hasComment = !availableComments || availableComments.includes(language);
                 visibleCount={limit}
                 language={language}
                 year={year}
+                tagsByCode={tagsByCode}
                 openFirstProject={tag === "all"}
                 starDeltaReference={projects[0].delta}
               />
-              {projects.length > limit && (
-                <button
-                  type="button"
-                  class="button show-more-button"
-                  data-show-more
-                >
-                  {t("common.view_project.show_more", {
-                    defaultValue: "SHOW MORE",
-                  })}
-                </button>
-              )}
+              <div class="ranking-actions">
+                {projects.length > limit && (
+                  <button
+                    type="button"
+                    class="button show-more-button"
+                    data-show-more
+                  >
+                    {t("common.view_project.show_more", {
+                      defaultValue: "SHOW MORE",
+                    })}
+                    <svg width="16" height="16" aria-hidden="true">
+                      <use href="/sprite.svg#chevron-down-icon" />
+                    </svg>
+                  </button>
+                )}
+                <CategoryTrendingLinks
+                  language={language}
+                  link={categoryTagLink}
+                  singleUrl={allCategoryUrl}
+                  pillKey=""
+                />
+                {pills!.map((pill) => (
+                  <CategoryTrendingLinks
+                    language={language}
+                    link={getPillTagLink(pill, tagsByCode)}
+                    pillKey={pill.key}
+                    hidden={true}
+                  />
+                ))}
+              </div>
             </ranking-filter>
           ) : (
             <>
@@ -89,6 +120,7 @@ const hasComment = !availableComments || availableComments.includes(language);
                   projects={topProjects}
                   language={language}
                   year={year}
+                  tagsByCode={tagsByCode}
                   openFirstProject={tag === "all"}
                   starDeltaReference={topProjects[0].delta}
                 />
@@ -100,22 +132,33 @@ const hasComment = !availableComments || availableComments.includes(language);
                 </p>
               )}
 
-              {projects.length > limit && (
-                <button
-                  type="button"
-                  class="button show-more-button"
-                  hx-get={`/${year}/${language}/${tag}`}
-                  hx-select=".extra-projects"
-                  hx-trigger="click"
-                  hx-target="this"
-                  hx-swap="outerHTML"
-                >
-                  {t("common.view_project.show_more", {
-                    defaultValue: "SHOW MORE",
-                  })}
-                  <LoadingIndicator />
-                </button>
-              )}
+              <div class="ranking-actions">
+                {projects.length > limit && (
+                  <button
+                    type="button"
+                    class="button show-more-button"
+                    hx-get={`/${year}/${language}/${tag}`}
+                    hx-select=".extra-projects"
+                    hx-trigger="click"
+                    hx-target="this"
+                    hx-swap="outerHTML"
+                  >
+                    {t("common.view_project.show_more", {
+                      defaultValue: "SHOW MORE",
+                    })}
+                    <svg width="16" height="16" aria-hidden="true">
+                      <use href="/sprite.svg#chevron-down-icon" />
+                    </svg>
+                    <LoadingIndicator />
+                  </button>
+                )}
+
+                <CategoryTrendingLinks
+                  language={language}
+                  link={categoryTagLink}
+                  singleUrl={allCategoryUrl}
+                />
+              </div>
             </>
           )
         }
@@ -205,13 +248,33 @@ const hasComment = !availableComments || availableComments.includes(language);
   ranking-filter {
     display: block;
   }
-  .show-more-button {
+  .ranking-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: 0.75rem;
+    margin-top: 1rem;
+  }
+  .ranking-actions :global(.extra-projects) {
+    flex-basis: 100%;
     width: 100%;
+    min-width: 0;
+    margin-top: -1rem;
+  }
+  .show-more-button {
+    flex: 1 1 160px;
+    width: auto;
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 4px;
-    margin-top: 1rem;
+    background: var(--white);
+    border-color: var(--active-color);
+    color: var(--active-color);
+  }
+  .show-more-button:hover {
+    background: var(--active-color);
+    color: var(--white);
   }
   .show-more-button[hidden] {
     display: none;

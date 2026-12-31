@@ -53,6 +53,12 @@ class RankingFilter extends HTMLElement {
     if (showMoreButton) {
       showMoreButton.hidden = this.activePill !== null || this.expanded;
     }
+
+    const activePillKey = this.activePill ?? "";
+    const pillLinkGroups = this.querySelectorAll<HTMLElement>("[data-pill-links]");
+    pillLinkGroups.forEach((group) => {
+      group.hidden = (group.dataset.pillLinks ?? "") !== activePillKey;
+    });
   }
 }
 

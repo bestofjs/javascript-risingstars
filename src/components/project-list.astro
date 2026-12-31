@@ -9,6 +9,7 @@ interface Props {
   projects: RawProject[];
   language: LanguageCode;
   year: number;
+  tagsByCode: Map<string, string>;
   openFirstProject?: boolean;
   offset?: number;
   starDeltaReference: number;
@@ -22,6 +23,7 @@ const {
   offset = 0,
   language,
   year,
+  tagsByCode,
   starDeltaReference,
   pills,
   visibleCount,
@@ -48,6 +50,7 @@ const {
             project={project}
             language={language}
             year={year}
+            tagsByCode={tagsByCode}
           />
         </ProjectInteractive>
       );

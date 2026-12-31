@@ -59,6 +59,7 @@ export const allYearsSchema = z.array(
   z.object({
     year: yearSchema,
     languages: z.array(languageCodeSchema),
+    current: z.boolean().optional(),
   }),
 );
 
@@ -74,6 +75,7 @@ export const categorySchema = z.object({
   limit: z.number().optional(),
   count: z.number().optional(),
   tags: z.array(z.string()).optional(),
+  bestOfJsTags: z.array(z.string()).optional(),
   excluded: z.array(z.string()).optional(),
   excludedTags: z.array(z.string()).optional(),
   availableComments: z.array(z.string()).optional(),

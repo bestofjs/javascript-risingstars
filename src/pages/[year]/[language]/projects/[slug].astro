@@ -44,7 +44,19 @@ const byYearData = orderBy(rawItems, ["id"], ["asc"]).map((item) => ({
   y: item.data.projects.find((project) => project.slug === slug)?.delta || 0,
 }));
 
-const showByYearData = byYearData.filter((item) => item.y > 0).length > 1;
+// TODO: a gap means the project was not ranked that year, not that it gained no stars.
+// Remove the `hasGap` condition when the data includes `yearly`:
+// https://github.com/bestofjs/bestofjs/issues/608
+const firstRankedIndex = byYearData.findIndex((item) => item.y > 0);
+const editionIndex = byYearData.findIndex(
+  (item) => item.x === `'${String(year).slice(2)}`,
+);
+const hasGap = byYearData
+  .slice(firstRankedIndex, editionIndex + 1)
+  .some((item) => item.y <= 0);
+
+const showByYearData =
+  !hasGap && byYearData.filter((item) => item.y > 0).length > 1;
 ---
 
 {

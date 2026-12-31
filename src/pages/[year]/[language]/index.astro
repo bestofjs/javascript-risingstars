@@ -5,6 +5,7 @@ import Introduction from "~/components/introduction.astro";
 import TableOfContent from "~/components/table-of-content.astro";
 import Category from "~/components/category.astro";
 import Conclusion from "~/components/conclusion.astro";
+import BestOfJsCta from "~/components/bestofjs-cta.astro";
 import ContributorsSection from "~/components/contributors-section.astro";
 import Footer from "~/components/footer.astro";
 import HtmxStyles from "~/components/htmx-styles.astro";
@@ -32,10 +33,8 @@ export function getStaticPaths() {
 const { year, language } = parsePageParams(Astro.params);
 const allYears = getAllYears();
 const languages = getAvailableLanguages(year);
-const { categories, projectsBySlug, projectsByTag } = await fetchPageProps(
-  year,
-  language,
-);
+const { categories, projectsBySlug, projectsByTag, tags } =
+  await fetchPageProps(year, language);
 const hasRankings = projectsBySlug.size > 0;
 const { t } = await useTranslations(language, year);
 const topCategoryCount = 8; // categories loaded eagerly
@@ -67,6 +66,7 @@ const bannerUrl = `/img/${year}/banner.png`;
               projects={projectsByTag[category.key]}
               language={language}
               year={year}
+              tags={tags}
             />
           ))}
           {categories.slice(topCategoryCount).map((category) => (
@@ -87,6 +87,7 @@ const bannerUrl = `/img/${year}/banner.png`;
           ))}
         </div>
         <Conclusion year={year} language={language} />
+        <BestOfJsCta year={year} language={language} />
       </>
     ) : (
       <div class="section main">
