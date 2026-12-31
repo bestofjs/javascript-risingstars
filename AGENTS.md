@@ -41,7 +41,7 @@ Pages are prerendered HTML, kept light with [htmx](https://htmx.org/). `hx-get` 
 ## Adding an edition or a language
 
 - **Edition.** Add `data/<year>.json`, categories, messages, and comments (`introduction.md` and `conclusion.md` are required) for the year. Update `years-setup.json` (move `current`) and `contributors-by-year.ts` in `src/settings/`, and raise the maximum of `yearSchema` in `src/schema.ts`.
-- **Language of an edition.** Add messages, `introduction.md`, and `conclusion.md`. Add the language to `years-setup.json` and `availableComments`, and add the translator to `contributors-by-year.ts`. A category with a `guest` also needs the translated bio.
+- **Language of an edition.** Add messages, `introduction.md`, and `conclusion.md`. Add the language to `years-setup.json` and `availableComments`, and add the translator to `contributors-by-year.ts`. A category with a `guest` also needs the translated bio. For a language not yet supported by the site, also extend `languageCodeSchema` in `src/schema.ts`, add it to `src/settings/languages.json`, and create `src/content/messages/common/<language>.json`.
 - **Images.** Follow `docs/generate-images.md` for new editions, and whenever the data or logos change.
 
 ## Checks
