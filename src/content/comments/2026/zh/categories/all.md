@@ -31,10 +31,10 @@ language: zh
 
 在三月份发布的几天里，X 上就充斥着许多自制的动画，从重制的 《Bad Apple》视频到文本中穿梭的发光龙，每一次整活的“重置”都相当于给这个库打了广告。它在最初发布的 24 小时内狂揽 16000 星标。你可以亲自看一看它们的 [官方 Demo](https://chenglou.me/pretext/)。
 
-#### Number 3: {astryx}
+#### 季军： {astryx}
 
-{astryx} is the design system that Meta used internally for eight years, [open-sourced in June](https://astryx.atmeta.com/blog/introducing-astryx): more than 150 React components, themes, templates, and a CLI that agents can use to find the right component and read its API. With {shadcnui}, you copy the components and own the code. With Astryx, you install a package and get the updates, but it's still in beta and requires React 19.
+{astryx} 是 Meta 内部用了八年的设计系统，[在今年六月开源了](https://astryx.atmeta.com/blog/introducing-astryx)。它包含 150 多个 React 组件、主题和模板，还提供了一个命令行工具（CLI），方便开发者查找所需组件并查阅其 API。与 {shadcnui} 不同 —— 后者采用“复制组件代码并自行掌控”的模式 —— Astryx 则是通过安装软件包来使用，并可获取后续更新。不过，Astryx 目前仍处于测试阶段，且要求使用 React 19。
 
-Under the hood, it's built with {stylex}, also from Meta: you write your styles in JavaScript, and they are compiled to atomic CSS.
+在底层它使用同样来自 Meta 的 {stylex} 构建：你以 JavaScript 形式编写样式，这些样式会被编译为原子化 CSS。
 
-So, are we entering the post-Tailwind CSS era? Not so fast! You don't have to write StyleX to use Astryx, and you can even [customize it with Tailwind classes](https://github.com/meta/astryx#readme). {tailwind-css} is still number 36 overall, with about 7,600 new stars, almost the same as last year, while StyleX gained about 1,600. The king will keep its crown for a long time, but it's good to see another approach getting attention.
+那么，我们是否正在进入“后 Tailwind CSS”时代呢？先别急！使用 Astryx 并不意味着必须编写 StyleX 代码，你甚至可以[利用 Tailwind 类名对其进行自定义](https://github.com/meta/astryx#readme)。{tailwind-css} 依然稳居总榜第 36 位，今年获得了约 7600 星标，与去年基本持平。而 StyleX 则新增了约 1600 颗星。Tailwind CSS 的霸主地位短期内恐怕难以撼动，但能看到另一种技术方案受到关注，终归是一件好事。

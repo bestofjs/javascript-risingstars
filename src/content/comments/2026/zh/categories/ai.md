@@ -3,10 +3,10 @@ id: ai
 language: zh
 ---
 
-2026 has been a year of AI waves, and an endless story of “tired and wired.” {openclaw} sits at number one, but 83% of its stars arrived from January through March; by December it was adding only 2,600 a month. The “claw” features were a hit: an always-on personal agent with memory, tools, messaging, and scheduled work. But the claws themselves died out as those features got rolled into the agents and harnesses people were already using.
+2026年是 AI 浪潮涌动的一年，也是一段“既疲惫又亢奋”的漫长故事。{openclaw} 坐上头把交椅，但是它 83% 的星标都是在一月到三月这期间获得的。在这之后直到十二月截止，它仅仅获得了月均 2600 星标。“龙虾”广受好评：它是一个始终在线的个人智能体，具备记忆、工具、消息收发及任务排期的能力。但“龙虾们”本身却逐渐消失了，因为龙虾的功能已被整合进人们已在使用的智能体和 Harness 之中了。
 
-That became the pattern. A new project shows up, demonstrates the need, and a month or two later it is just another feature in the agents. Memory, codebase understanding, and browser control began the year as projects you went looking for; now they are built in. {understand-anything}, {codegraph}, {claude-mem}, and {page-agent} became agent features.
+这成了一种模式。每当一个新的工具问世，展现出了它所面对的相关需求，一两个月后这些功能就会变成智能体中的功能。在年初的时候，记忆、代码库理解、以及对浏览器的控制等这些功能，还属于需要你主动去寻找的功能。但现在，这些功能都已经在智能体中内置了。{understand-anything}、{codegraph}、{claude-mem} 和 {page-agent} 现在已经成为智能体集成的功能。
 
-The wired projects are where those features land, or the work the agents cannot so easily absorb: a harness, a complete workflow, or the infrastructure and data underneath it. That is why {hyperframes} and {t3code} surged late, while {firecrawl}, {opencode}, and {pi} kept compounding. T3 Code also comes with a warning: its surge arrived alongside a telemetry and trust controversy. Wired is not the same thing as trusted.
+那些真正接入工作流的项目，才是这些功能最终落地的地方，或者是在接手智能体暂时消化不了的工作：一个 Harness、一套完整的工作流，或者底下支撑它们的基础设施和数据。正因如此，{hyperframes} 和 {t3code} 在后期实现激增，而 {firecrawl}、{opencode} 和 {pi} 持续保持增长。T3 Code 的出现也伴随着警示：它的迅速崛起，同时也伴随着一场关于遥测和信任的争议。能够“联网”，并不等同于值得信赖。
 
-IMHO, 2027 should be the year you internalize that AI in software development is not a blip. It is not going away, and traditional hand-coding is not coming back. The trick to living in that world is staying informed, watching the trends, and regularly incorporating new tooling into your workflow.
+在我看来，2027 年我们应该真正意识到一件事，AI 在软件开发领域的应用绝非昙花一现。AI 编程不会消失了，而“古法编程”也不会再回来了。在新世界里生存的诀窍在于保持信息灵通、关注新趋势，并定期接纳新工具。
