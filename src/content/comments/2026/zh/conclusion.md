@@ -23,7 +23,7 @@ language: zh
 
 今年，{astro} 和 {vite} 的团队陆续加入了 Cloudflare。Vercel 在七月 [收购](https://vercel.com/blog/vercel-acquires-better-auth) 了 {better-auth} 团队 —— 这个项目曾是我们去年的特别推荐。该项目将持续保持免费和开源。
 
-Deno 则有不同的结局。他们整个团队在十月 [加入了 Cloudflare](https://deno.com/blog/cloudflare)，为 Cloudflare Workers 工作。该运行时环境还将获得为期一年的修复更新，此后团队将停止对其进行开发。在我看来，这是一个合乎逻辑的举动：既生 {Bun}，何生 {Deno}？二者要解决的问题类似，一山难容二虎。不过，我们应该对 Deno 的贡献给予肯定：它从一开始就支持直接运行 TypeScript，而如今 Node.js 也具备了这一能力。
+Deno 则有不同的结局。他们整个团队在十月 [加入了 Cloudflare](https://deno.com/blog/cloudflare)，为 Cloudflare Workers 工作。该运行时环境还将获得为期一年的修复更新，此后团队将停止对其进行开发。在我看来，这是一个合乎逻辑的举动：既生 {Bun}，何生 Deno？二者要解决的问题类似，一山难容二虎。不过，我们应该对 Deno 的贡献给予肯定：它从一开始就支持直接运行 TypeScript，而如今 Node.js 也具备了这一能力。
 
 #### 难点是什么
 

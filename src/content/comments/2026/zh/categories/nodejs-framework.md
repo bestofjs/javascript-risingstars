@@ -7,7 +7,7 @@ language: zh
 
 对 {astro} 来说这是很重要的一年，Astro 团队在一月 [加入了 Cloudflare](https://astro.build/blog/joining-cloudflare/)，并且在六月使用 Rust 重写了编译器后，达成了更快的构建速度。（没错，当前网站就是用 Astro 构建的！）
 
-第二名 {vinext} 也是来自于 Cloudflare，但这个故事非常特别。它是在｛vite｝之上构建的｛nextjs｝API 的拷贝，由一名工程师和 AI [在一周内制作完成](https://blog.cloudflare.com/vinext)。它的目标很明确，在任何地方都可以运行 Next.js 项目，不仅仅是在 Vercel 上。
+第二名 {vinext} 也是来自于 Cloudflare，但这个故事非常特别。它是在 {vite} 之上构建的 {nextjs} API 的拷贝，由一名工程师和 AI [在一周内制作完成](https://blog.cloudflare.com/vinext)。它的目标很明确，在任何地方都可以运行 Next.js 项目，不仅仅是在 Vercel 上。
 
 这很快引发了 Cloudflare 和 Vercel 的新一轮斗争。两天后，Vercel 的 CEO [宣布](https://officechai.com/ai/after-cloudflare-created-vercels-next-js-in-a-week-using-ai-vercel-discloses-7-bugs-in-the-new-framework) 他的团队在这个“AI 开发的框架” 中发现了 7 个安全问题。
 
