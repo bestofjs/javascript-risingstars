@@ -8,12 +8,12 @@
   },
   "introduction": {
     "table_of_contents": "目次",
-    "explanation": "以下は、2026年の1年間で増加したGitHubのスター数によるランキングです。Webプラットフォームに関するベストプロジェクトを集めたリストである{{link}}からの一年間の分析です。各プロジェクトをクリックすると、より詳細な情報を閲覧することができます。",
+    "explanation": "以下のグラフは、過去12か月間にGitHubで増えたスター数を比較したものです。対象は、Webプラットフォーム関連の優れたプロジェクトを集めた{{link}}の掲載プロジェクトです。プロジェクトをクリックすると、詳細を表示できます。",
     "rankings_pending": "2026年のランキングは現在準備中です。"
   },
   "conclusion": "おわりに",
   "categories": {
-    "all": "総合ランキング",
+    "all": "総合ランキング（AIを除く）",
     "framework": "フロントエンドフレームワーク",
     "nodejsframework": "バックエンド/フルスタック",
     "react": "React エコシステム",
@@ -36,6 +36,15 @@
     "csslib": "CSSライブラリ",
     "chart": "図形描画ライブラリ",
     "component": "コンポーネントライブラリ"
+  },
+  "pills": {
+    "label": "プロジェクトを絞り込む",
+    "all": "すべて",
+    "personal-agents": "パーソナルエージェント",
+    "coding-agents": "コーディングエージェント",
+    "context-memory": "コンテキストとメモリ",
+    "orchestrators": "オーケストレーター",
+    "mcp": "MCP"
   },
   "social": {
     "text": "2026年のJavaScriptの動きを俯瞰しよう"

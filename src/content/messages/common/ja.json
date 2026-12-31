@@ -36,6 +36,20 @@
     "data": "GitHub情報",
     "stars_total": "累計スター数",
     "links": "リンク",
+    "tags": "タグ",
     "show_more": "もっと見る"
+  },
+  "trending": {
+    "trending_now": "今のトレンド",
+    "trending_now_aria": "Best of JSで{{name}}の今のトレンドを見る",
+    "all_projects": "全プロジェクト"
+  },
+  "next_race": {
+    "title": "{{year}}年のレースを追いかけよう",
+    "description": "次のライジングスターは、もうスターを集め始めています。Best of JSなら、注目のプロジェクトを1年中チェックできます。",
+    "archive_title": "今のトレンドをチェックしよう",
+    "archive_description": "JavaScriptの変化は速いです。今スターを増やしているプロジェクトをBest of JSで確認できます。",
+    "trending_button": "今のトレンド",
+    "monthly_link": "月間ランキング"
   }
 }
