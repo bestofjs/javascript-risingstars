@@ -1,0 +1,67 @@
+---
+import { useCommonTranslations } from "~/i18n/utils";
+import type { LanguageCode } from "~/schema";
+import type { TagLink } from "~/utils/bestofjs-links";
+
+export interface Props {
+  language: LanguageCode;
+  link?: TagLink;
+  singleUrl?: string;
+  pillKey?: string;
+  hidden?: boolean;
+}
+
+const { language, link, singleUrl, pillKey, hidden = false } = Astro.props;
+const tCommon = await useCommonTranslations(language);
+const href = link?.url ?? singleUrl;
+const targetName = link ? link.name : tCommon("trending.all_projects");
+const ariaLabel = tCommon("trending.trending_now_aria", {
+  name: targetName,
+  interpolation: { escapeValue: false },
+});
+---
+
+{
+  href && (
+    <a
+      class="button trending-link"
+      href={href}
+      aria-label={ariaLabel}
+      title={ariaLabel}
+      data-pill-links={pillKey}
+      hidden={hidden || undefined}
+    >
+      {tCommon("trending.trending_now")}
+      <svg width="15" height="15" aria-hidden="true">
+        <use href="/sprite.svg#external-link-icon" />
+      </svg>
+    </a>
+  )
+}
+
+<style>
+  .trending-link {
+    flex: 1 1 160px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    border-color: var(--light-border-color);
+    color: var(--text-color);
+    text-transform: uppercase;
+  }
+  .trending-link[hidden] {
+    display: none;
+  }
+  .trending-link:hover {
+    border-color: var(--active-color);
+    color: var(--active-color);
+  }
+  .trending-link:focus-visible {
+    outline: 2px solid var(--active-color);
+    outline-offset: 2px;
+  }
+  .trending-link svg {
+    flex: none;
+  }
+</style>

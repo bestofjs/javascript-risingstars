@@ -24,11 +24,11 @@
   {
     "key": "framework",
     "count": 15,
-    "availableComments": []
+    "availableComments": ["en"]
   },
   {
     "key": "react",
-    "tags": ["react", "react-native"],
+    "tags": ["react"],
     "count": 20,
     "excluded": ["react", "react-native", "storybook", "trpc", "expo"],
     "availableComments": ["en", "zh"],
@@ -36,9 +36,10 @@
   },
   {
     "key": "nodejs-framework",
-    "tags": ["nodejs-framework", "fullstack"],
+    "tags": ["backend-framework", "fullstack"],
+    "limit": 10,
     "count": 20,
-    "availableComments": []
+    "availableComments": ["en"]
   },
   {
     "key": "build",
@@ -85,6 +86,7 @@
   {
     "key": "test-framework",
     "tags": ["test", "test-framework", "automation"],
+    "bestOfJsTags": ["test"],
     "excludedTags": ["ai"],
     "excluded": ["json-server"],
     "count": 10,

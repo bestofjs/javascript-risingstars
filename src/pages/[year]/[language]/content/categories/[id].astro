@@ -14,7 +14,12 @@ export const prerender = true;
 export async function getStaticPaths() {
   const categories = await getAllCategories();
   return categories
-    .filter((item) => item.category.isTruncated)
+    .filter(
+      (item) =>
+        item.category.isTruncated &&
+        (!item.category.availableComments ||
+          item.category.availableComments.includes(item.language)),
+    )
     .map((item) => ({
       params: {
         year: item.year,

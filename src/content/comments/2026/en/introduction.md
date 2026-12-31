@@ -3,7 +3,7 @@ id: introduction
 language: en
 ---
 
-JavaScript Rising Stars is 10 years old, and this is the 11th edition! 🎂
+JavaScript Rising Stars is 10 years old! 🎂
 
 In 2016, {vuejs} won our first edition with 26,000 stars. In 2026, the year of AI agents, {openclaw} gained nearly 400,000!
 

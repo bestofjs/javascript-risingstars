@@ -2,7 +2,7 @@
 
 # JavaScript Rising Stars
 
-An overview of the JavaScript landscape in 2025: trends about frontend, backend and fullstack frameworks, React and Vue.js ecosystems, build tools, AI tools, testing, state management...
+An overview of JavaScript in 2025: trends about frontend, backend and fullstack frameworks, React and Vue.js ecosystems, build tools, AI tools, testing, state management...
 
 ## Contributors
 

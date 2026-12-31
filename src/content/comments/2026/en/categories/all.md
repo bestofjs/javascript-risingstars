@@ -26,3 +26,11 @@ It was not an easy decision. The question we ask is: does the project still make
 {pretext} is a tiny TypeScript library by [Cheng Lou](https://x.com/_chenglou), a former React core team member, that measures and lays out multiline text without touching the DOM. It measures text once with canvas, then computes line breaks and heights with pure arithmetic, avoiding costly browser reflows. It supports nearly every writing system, from CJK to right-to-left Arabic and emoji.
 
 What really made it go viral was the fun factor: since layout becomes just math, text can flow around anything that moves. Within days of the March launch, X was flooded with homemade animations, from the "Bad Apple" music video redrawn with paragraphs to a glowing dragon weaving through text. Every remix advertised the library, which gained about 16,000 stars in its first 24 hours. Check the [official demos](https://chenglou.me/pretext/) to see for yourself!
+
+#### Number 3: {astryx}
+
+{astryx} is the design system that Meta used internally for eight years, [open-sourced in June](https://astryx.atmeta.com/blog/introducing-astryx): more than 150 React components, themes, templates, and a CLI that agents can use to find the right component and read its API. With {shadcnui}, you copy the components and own the code. With Astryx, you install a package and get the updates, but it's still in beta and requires React 19.
+
+Under the hood, it's built with {stylex}, also from Meta: you write your styles in JavaScript, and they are compiled to atomic CSS.
+
+So, are we entering the post-Tailwind CSS era? Not so fast! You don't have to write StyleX to use Astryx, and you can even [customize it with Tailwind classes](https://github.com/meta/astryx#readme). {tailwind-css} is still number 36 overall, with about 7,600 new stars, almost the same as last year, while StyleX gained about 1,600. The king will keep its crown for a long time, but it's good to see another approach getting attention.
