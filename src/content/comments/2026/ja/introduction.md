@@ -3,4 +3,8 @@ id: introduction
 language: ja
 ---
 
-JavaScript Rising Stars 第11回へようこそ！
+JavaScript Rising Starsは10周年を迎えました！🎂
+
+2016年の第1回は、{vuejs}が2万6000スターで優勝しました。AIエージェントの年となった2026年は、{openclaw}が40万近いスターを獲得しました！
+
+これは、AI以外で首位の{remotion}の約7倍です。総合ランキングが意味を失わないように、AIプロジェクトは総合から外し、AIランキングだけに掲載することにしました。AIランキングは総合のすぐ後にあり、30プロジェクトまで枠を広げています。
