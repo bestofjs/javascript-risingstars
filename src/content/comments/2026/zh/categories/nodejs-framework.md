@@ -12,7 +12,7 @@ language: zh
 这很快引发了 Cloudflare 和 Vercel 的新一轮斗争。两天后，Vercel 的 CEO [宣布](https://officechai.com/ai/after-cloudflare-created-vercels-next-js-in-a-week-using-ai-vercel-discloses-7-bugs-in-the-new-framework) 他的团队在这个“许愿式编程的产物” 中发现了 7 个安全问题。
 
 
-那么，它能长久立足吗？它在九月迎来了[1.0 版本](https://blog.cloudflare.com/vinext-nextjs-on-vite/)，Cloudflare 表示，客户们已经开始在生产环境中使用它了。但是有 80% 左右的星标都是在三月之前获得的，并且它必须跟随 Next.js 的每一个变更，这之中智能体承担了大部分工作。长远来看，它的未来仍然是个悬而未决的问题。
+它在九月迎来了[1.0 版本](https://blog.cloudflare.com/vinext-nextjs-on-vite/)，Cloudflare 表示，客户们已经开始在生产环境中使用它了。但是有 80% 左右的星标都是在三月之前获得的，并且它必须跟随 Next.js 的每一个变更，这之中智能体承担了大部分工作。长远来看，它的未来仍然是个悬而未决的问题。
 
 被模仿的原版 —— Next.js —— 紧随其后，排名第三。从 [16.3 版本](https://nextjs.org/blog/next-16-3) 中的即时导航，到 [16.5 版本](https://nextjs.org/blog/next-16-5) 中更快的构建速度，Next.js 度过了十分忙碌的一年。Next.js 正在走它自己的路：在大多数都在使用 Vite 的时代背景下，Next.js 在下一个主要版本将 [只支持 Turbopack](https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack)，这是他们自己的打包工具。
 

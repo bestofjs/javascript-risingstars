@@ -17,8 +17,6 @@ language: zh
 在你开始之前，先查看一下许可：对于个人及规模在 3 人（含）以下的公司，Remotion 是免费的。更大规模的公司则需要[购买许可](https://www.remotion.dev/docs/license/pricing)。
 
 
-一个源自 2020 年的构想，在六年之后找到了它最理想的用户群体：不仅包括 React 开发人员，还包括他们的智能体！
-
 **平心而论，本可有另一位胜出者。** 此排名未包含 AI 项目，因为 AI 项目在它们自己的排行榜里。3 月推出的 {hyperframes} 同样支持通过代码生成视频，它使用的是纯 HTML，而非 React。该项目收获了约 11.6 万颗星标，数量是 Remotion 的两倍！如果总榜包含全部类别，{hyperframes} 本可位居榜首。
 
 这并非一个简单的决定。我们提出的问题是，AI 是否是该项目所提供的核心功能？对于 Remotion 而言，答案是否定的 —— 早在“智能体”出现之前，开发者们就已经使用它多年了。虽然 HyperFrames 也可以手动操作，但它最初就是为智能体而构建的，且其定位本身就是一款“AI 视频编辑器”。
@@ -39,4 +37,4 @@ language: zh
 
 在底层它使用同样来自 Meta 的 {stylex} 构建：你以 JavaScript 形式编写样式，这些样式会被编译为原子化 CSS。
 
-那么，我们是否正在进入“后 Tailwind CSS”时代呢？先别急！使用 Astryx 并不意味着必须编写 StyleX 代码，你甚至可以[利用 Tailwind 类名对其进行自定义](https://github.com/meta/astryx#readme)。{tailwind-css} 依然稳居总榜第 36 位，今年获得了约 7600 星标，与去年基本持平。而 StyleX 则新增了约 1600 颗星。Tailwind CSS 还会长期稳坐霸主地位，难以撼动。但能看到另一种技术方案受到关注，终归是一件好事。
+使用 Astryx 并不意味着必须编写 StyleX 代码，你甚至可以[利用 Tailwind 类名对其进行自定义](https://github.com/meta/astryx#readme)。{tailwind-css} 依然稳居总榜第 36 位，今年获得了约 7600 星标，与去年基本持平。而 StyleX 则新增了约 1600 颗星。Tailwind CSS 还会长期稳坐霸主地位，难以撼动。但能看到另一种技术方案受到关注，终归是一件好事。
