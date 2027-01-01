@@ -21,9 +21,9 @@ language: zh
 
 **平心而论，本可有另一位胜出者。** 此排名未包含 AI 项目，因为 AI 项目在它们自己的排行榜里。3 月推出的 {hyperframes} 同样支持通过代码生成视频，它使用的是纯 HTML，而非 React。该项目收获了约 11.6 万颗星标，数量是 Remotion 的两倍！如果总榜包含全部类别，{hyperframes} 本可位居榜首。
 
-It was not an easy decision. The question we ask is: is AI at the center of what the project offers today? For Remotion, the answer is no: developers used it for years before agents. You can use HyperFrames by hand too, but it was built for agents and it presents itself as an AI video editor.
+这并非一个简单的决定。我们提出的问题是，AI 是否是该项目所提供的核心功能？对于 Remotion 而言，答案是否定的 —— 早在“智能体”出现之前，开发者们就已经使用它多年了。虽然 HyperFrames 也可以手动操作，但它最初就是为智能体而构建的，且其定位本身就是一款“AI 视频编辑器”。
 
-{n8n}, the most popular project of 2025, is the hardest case. It was created in 2019, and you can still automate your work without AI. But today it presents itself as [a platform for AI agents](https://github.com/n8n-io/n8n), so it's in the AI ranking. Here, its 50,000 stars would make it number 3! The line is thin, and we may have to draw it again next year.
+{n8n} 是 2025 年的年度冠军，也是最难归类的案例。它诞生于 2019 年，即便在没有 AI 的情况下，也能用于实现工作自动化。但如今，它将自身定位为[一个 AI 智能体平台](https://github.com/n8n-io/n8n)，因此被纳入了 AI 榜单。按此标准，它凭借 5 万星标位居第三！界限十分模糊，明年我们或许需要重新划定这一界限。
 
 #### 亚军： {pretext}
 

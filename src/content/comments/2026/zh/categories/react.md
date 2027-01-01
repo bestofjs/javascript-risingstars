@@ -3,24 +3,26 @@ id: react
 language: zh
 ---
 
-You can read the stories of {remotion} and {astryx}, the top 2, in the Overall ranking. Here, let's talk about the trend behind many of these projects: agents write React now.
+您可以阅读一下总榜排名前两位的 {remotion} 和 {astryx} 背后的故事。接下来，让我们探讨一下这些项目所呈现出的一个趋势：如今，智能体也开始编写 React 代码了。
 
-They even influence technical choices. In August, we learned that Cursor had moved most of its app [from Solid to React](https://x.com/poteto/status/2089227731305464150). One of the reasons: agents were "quite bad at writing good Solid code". It's a big advantage for {react}, and a challenge for every new framework.
 
-#### Who checks the code?
+它们甚至会影响技术抉择。八月，我们发觉 Cursor 已经将他们绝大多数的应用[从 Solid 迁移到了 React](https://x.com/poteto/status/2089227731305464150)。其中一个原因是：智能体“不太擅长编写高质量的 Solid 代码”。这对 {react} 而言则是一个巨大的优势，同时对其它的框架来说也是一个挑战。
 
-Writing React is easy for an agent. Writing good React is another story!
+#### 谁来检查代码？
 
-This is the idea of {react-doctor}, a newcomer at number 7: "Your agent writes bad React. This catches it". It scans your project to find problems with state, effects, performance, security or accessibility. You can run it yourself, on every pull request, or let your agent use it as a skill. Note that telemetry is on by default, but you can turn it off.
+编写 React 代码对智能体来说很简单。但写好 React 代码就是另一回事了！
 
-{shadcnui}, number 3, tries to avoid the mistakes in the first place. Since March, [its own skill](https://ui.shadcn.com/docs/changelog/2026-03-cli-v4) teaches agents how to use the components.
+这是 {react-doctor} 的理念 —— 它初来乍到，位列第七名。“你的智能体写了很差的 React 代码，我帮你揪出问题”。它会扫描你的项目，找到与状态、副作用、性能、安全或可访问性相关的问题。你可以自己动手，或是让你的智能体以 Skill 的形式使用它，用在任何一个拉取请求上。请注意，遥测功能默认开启，但你可以将其关闭。
 
-Then in July, [Base UI replaced Radix](https://ui.shadcn.com/docs/changelog/2026-07-base-ui-default) as the default for new projects. You don't have to migrate, but if you want to, there is a skill for that too: your agent converts the components one by one. Why not a classic migration script? "Because you own the code", and you may have changed it.
+位列第三名的 {shadcnui}，尝试从一开始就避免错误的出现。[它的 Skill](https://ui.shadcn.com/docs/changelog/2026-03-cli-v4) 从三月起就在尝试教导智能体如何使用它的组件。
 
-#### React Compiler goes to Rust
 
-React Compiler optimizes your components automatically, so you don't need to write `useMemo` and `useCallback` by hand. In June, the team merged [a Rust version](https://github.com/facebook/react/pull/36173) to make builds faster. It's still experimental, and here again agents did a lot of the work: the architecture was guided by humans, but most of the code was written by AI.
+随后在 7 月，[Base UI 取代 Radix](https://ui.shadcn.com/docs/changelog/2026-07-base-ui-default)，成为新项目的默认选择。你不需要做迁移，但如果你确实有此需求，同样有 Skill 可以帮你完成。可以由你的智能体逐个转换这些组件。为什么不采用传统的迁移脚本呢？因为“代码归你所有”，而且你可能已经对其进行过修改。
 
-#### What's next?
+#### React 编译器拥抱 Rust
 
-With {json-render}, number 6, AI builds the interface while your app is running. You define the components it can use, and it combines them to answer the user. Almost half of its stars came in January, the month of its launch. Is it just a launch effect, or the future of our interfaces? Let's see next year!
+React 编译器会自动优化你的组件，因此你无需手动编写 `useMemo` 和 `useCallback`。React 编译器团队在六月合并了 [一个 Rust 版本](https://github.com/facebook/react/pull/36173)，提升了构建速度。但这仍处于实验阶段。在此过程中，智能体承担了大量工作。架构由人类主导，但大部分代码均由 AI 编写。
+
+#### 下一步是什么？
+
+在第六名 {json-render} 的帮助下，AI 能够在你应用的运行期间构建界面。你定义好它可用的组件，它便可以将这些组件组合起来，来反馈给用户。它发布于一月，而它超过半数星标都是发布当月获得的。这究竟是新发布带来的一时的热度，还是用户界面未来的方向呢？我们在新的一年拭目以待！

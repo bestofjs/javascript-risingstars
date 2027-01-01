@@ -5,9 +5,9 @@ language: zh
 
 十年前，在我们[第一期](https://risingstars.js.org/2016/en) 的总结中，我们写道：“虽然 2016 年出现了‘JS 疲劳’，也发生了戏剧性的事件……”。当时我们已经疲于在各种框架和构建工具中做出选择。
 
-Ten years ago, choosing a framework could feel like the biggest decision in a project. Today, an agent can get you started in one you barely know. You might feel that choice later, when you need to track down a slow page or deploy an update.
+十年前，框架的或许是项目中最重大的决策。如今，在智能体的帮助下，即便你对某个框架知之甚少，也能直接上手使用。不过，这个选择所带来的后果，可能要等到你排查页面为什么变慢，或者是某一次更新部署的时候才能感受得到了。
 
-Brooks Lybrand, from the Remix team, writes about where that fatigue went in [Do frameworks matter anymore?](https://brookslybrand.com/posts/do-frameworks-matter-anymore/):
+Remix 团队的 Brooks Lybrand 在他的文章 [框架还重要吗？](https://brookslybrand.com/posts/do-frameworks-matter-anymore/) 中探讨了“那种疲劳感”后来的去向：
 
 > 大家终于可以摆脱“JavaScript 疲劳”了 —— 这可真是太好了，毕竟我们都知道，大家早已对那种“AI 炒作”与“末日论”交替循环的局面感到疲惫不堪。
 
@@ -37,12 +37,12 @@ Deno 则有不同的结局。他们整个团队在十月 [加入了 Cloudflare](
 
 写代码的成本变低了，但仍然需要人类投入时间来审查代码。
 
-#### What will 2027 bring?
+#### 2027 有什么值得期待？
 
-No bets this year! Two things I'm watching are how people learn web development and what experienced developers can build with AI.
+今年不打赌了！我正关注两件事：人们如何学习 Web 开发，以及经验丰富的开发者能借助 AI 做出什么成果。
 
-As more developers turn to AI for answers, what happens to the people who taught us the web? [The death of web development education](https://molily.de/web-dev-education/) looks at what's changing. Axel Rauschmayer has explained JavaScript since 2005. His income from books went to zero, and his 2ality blog is [temporarily offline](https://2ality.com).
+随着越来越多的开发者开始向 AI 寻求答案，那些曾经传授我们互联网知识的人，如今境况如何？[Web 开发教育之死](https://molily.de/web-dev-education/) 一文探讨了正在发生的变化。Axel Rauschmayer 自 2005 年开始就致力于讲解 JavaScript，但如今他没有任何来自出书的收入了。而他著名的 2ality 博客也已 [暂时下线](https://2ality.com)。
 
-If you know what to build and how to judge the result, AI can help you go further on your own. I wonder how people who are just starting out will learn to make those judgments as more of the code is written for them.
+如果你知道该做什么，也知道如何评判结果，那么即便你只有一个人，你也能走得更远。我很好奇，随着越来越多的代码由他人代为编写，那些刚入门的人该如何学会做出相应的判断。
 
-Back in 2016, {react}, {vuejs} and {nodejs} were already part of the picture. They're still here, even as the way we work with them changes. What will we be glad we learned about our tools when we look back on 2027? See you next year!
+回首 2016 年，{react}, {vuejs} 和 {nodejs} 就已崭露头角。尽管我们使用它们的方式在不断演变，但它们依然活跃在技术舞台上。当我们回望 2027 年时，有哪些工具会让自己庆幸曾深入了解过呢？明年见！
