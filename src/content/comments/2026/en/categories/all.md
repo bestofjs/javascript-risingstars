@@ -19,7 +19,9 @@ An idea from 2020 that found its perfect users six years later: not only React d
 
 **To be fair, there could have been another winner.** This ranking does not include AI projects, as they have their own category. {hyperframes}, launched in March, also creates videos from code, with plain HTML instead of React. It gained about 116,000 stars, twice as many as Remotion! With a different tag, it would be number 1 here.
 
-It was not an easy decision. The question we ask is: does the project still make sense without AI? Remotion does, developers used it for years before agents. You can use HyperFrames by hand too, but it was built for agents and it presents itself as an AI video editor. The line is thin, and we may have to draw it again next year.
+It was not an easy decision. The question we ask is: is AI at the center of what the project offers today? For Remotion, the answer is no: developers used it for years before agents. You can use HyperFrames by hand too, but it was built for agents and it presents itself as an AI video editor.
+
+{n8n}, the most popular project of 2025, is the hardest case. It was created in 2019, and you can still automate your work without AI. But today it presents itself as [a platform for AI agents](https://github.com/n8n-io/n8n), so it's in the AI ranking. Here, its 50,000 stars would make it number 3! The line is thin, and we may have to draw it again next year.
 
 #### Number 2: {pretext}
 

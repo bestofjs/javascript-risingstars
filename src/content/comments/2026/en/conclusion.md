@@ -5,7 +5,9 @@ language: en
 
 Ten years ago, the conclusion of our [first edition](https://risingstars.js.org/2016/en) started with these words: "Despite the JavaScript fatigue™ and the dramas...". At that time, we were tired of choosing between too many frameworks and build tools.
 
-In 2026, the framework wars are over. Brooks Lybrand, from the Remix team, says it well in [Do frameworks matter anymore?](https://brookslybrand.com/posts/do-frameworks-matter-anymore/):
+Ten years ago, choosing a framework could feel like the biggest decision in a project. Today, an agent can get you started in one you barely know. You might feel that choice later, when you need to track down a slow page or deploy an update.
+
+Brooks Lybrand, from the Remix team, writes about where that fatigue went in [Do frameworks matter anymore?](https://brookslybrand.com/posts/do-frameworks-matter-anymore/):
 
 > People can stop being fatigued by JavaScript, and thank goodness because we all know we're fatigued by the AI hype/doomer cycle.
 
@@ -35,12 +37,12 @@ Maintainers are tired too. Sindre Sorhus, one of the most prolific open source d
 
 Writing code became cheap, but reviewing it still takes human time.
 
-#### What to expect in 2027?
+#### What will 2027 bring?
 
-No bets this year! The times are crazier than ever, and there is a huge spectrum between the negative and the positive views.
+No bets this year! Two things I'm watching are how people learn web development and what experienced developers can build with AI.
 
-On the negative side, read [The death of web development education](https://molily.de/web-dev-education/). People who taught us the web cannot make a living from it anymore, because developers now ask AI. One of them is Axel Rauschmayer, who has explained JavaScript since 2005: the income from the books went to zero, and the famous 2ality blog is [temporarily offline](https://2ality.com).
+As more developers turn to AI for answers, what happens to the people who taught us the web? [The death of web development education](https://molily.de/web-dev-education/) looks at what's changing. Axel Rauschmayer has explained JavaScript since 2005. His income from books went to zero, and his 2ality blog is [temporarily offline](https://2ality.com).
 
-On the positive side, AI amplifies what skilled developers can do. If you know what to build and how to judge the result, you can go further than ever, even alone. But it also means that "the rich get richer": the gap may grow with those who are still learning.
+If you know what to build and how to judge the result, AI can help you go further on your own. I wonder how people who are just starting out will learn to make those judgments as more of the code is written for them.
 
-Both sides are true at the same time, and maybe that is why we are so tired. The JavaScript fatigue did not last forever: {react}, {vuejs} and {nodejs} were already there in 2016, and they are still here. Let's see what remains of this one. See you next year!
+Back in 2016, {react}, {vuejs} and {nodejs} were already part of the picture. They're still here, even as the way we work with them changes. What will we be glad we learned about our tools when we look back on 2027? See you next year!
