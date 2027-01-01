@@ -3,11 +3,11 @@ id: nodejs-framework
 language: ja
 ---
 
-{astro}はこのカテゴリの上位の常連です。2022年から毎年4位以内に入り、今年ついに初の1位になりました！コンテンツ中心のWebサイト向けのフレームワークで、ブラウザに送るJavaScriptをごくわずかに抑えます。[State of JS 2025](https://2025.stateofjs.com/en-US/libraries/meta-frameworks/)の調査でも、同じカテゴリで最も高い満足度を得ました。
+{astro}はこのカテゴリの上位の常連です。2022年から毎年4位以内に入り、今年ついに初の1位になりました！コンテンツ中心のWebサイト向けのフレームワークで、ブラウザに送るJavaScriptをごくわずかに抑えます。[State of JS 2025](https://2025.stateofjs.com/en-US/libraries/meta-frameworks/)の調査でも、メタフレームワークのカテゴリで最も高い満足度を得ました。
 
 大きな動きのある1年でした。1月に開発チームが[Cloudflareに加わり](https://astro.build/blog/joining-cloudflare/)、6月には[Astro 7](https://astro.build/blog/astro-7/)が、Rustで書き直したコンパイラでビルドを高速化しました。（はい、このサイトもAstroで作っています！）
 
-2位の{vinext}もCloudflare発ですが、経緯はまったく違います。{vite}の上に{nextjs}のAPIを再現したもので、エンジニア1人とAIが[1週間で](https://blog.cloudflare.com/vinext)作りました。目的は、Next.jsアプリをVercel以外のどこでも動かせるようにすることです。
+2位の{vinext}もCloudflare発ですが、経緯はまったく違います。{vite}の上に{nextjs}のAPIを再現したもので、エンジニア1人とAIが[1週間で](https://blog.cloudflare.com/vinext)作りました。目的は、Vercelに限らず、どこでもNext.jsアプリを動かせるようにすることです。
 
 これをきっかけに、CloudflareとVercelの争いがすぐに再燃しました。2日後、VercelのCEOは、この「バイブコーディングで作られたフレームワーク」に自社チームが7件のセキュリティ問題を見つけたと[発表しました](https://officechai.com/ai/after-cloudflare-created-vercels-next-js-in-a-week-using-ai-vercel-discloses-7-bugs-in-the-new-framework)。
 
@@ -23,4 +23,4 @@ Kent C. Dodds氏は、自分の製品を{remix} 3からTanStack Startに[移行�
 
 > エージェントがフレームワークの機能を何度も作り直しているなら、それはエージェントではなく、フレームワークに問題があるというサインだ。
 
-つまり、フレームワークはまだ必要です。難しい問題を一度だけ、あなたとあなたのエージェントに代わって解決してくれます。
+つまり、フレームワークはまだ必要です。難しい問題を、開発者とエージェントのために一度で解決してくれます。
