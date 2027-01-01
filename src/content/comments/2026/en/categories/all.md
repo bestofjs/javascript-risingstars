@@ -15,8 +15,6 @@ The human is still in the loop: Remotion Studio became fully interactive this ye
 
 Before you start, check the license: Remotion is free for individuals and companies of up to 3 people. Bigger companies need [a paid license](https://www.remotion.dev/docs/license/pricing).
 
-An idea from 2020 that found its perfect users six years later: not only React developers, but also their agents!
-
 **To be fair, there could have been another winner.** This ranking does not include AI projects, as they have their own category. {hyperframes}, launched in March, also creates videos from code, with plain HTML instead of React. It gained about 116,000 stars, twice as many as Remotion! With a different tag, it would be number 1 here.
 
 It was not an easy decision. The question we ask is: is AI at the center of what the project offers today? For Remotion, the answer is no: developers used it for years before agents. You can use HyperFrames by hand too, but it was built for agents and it presents itself as an AI video editor.
@@ -35,4 +33,4 @@ What really made it go viral was the fun factor: since layout becomes just math,
 
 Under the hood, it's built with {stylex}, also from Meta: you write your styles in JavaScript, and they are compiled to atomic CSS.
 
-So, are we entering the post-Tailwind CSS era? Not so fast! You don't have to write StyleX to use Astryx, and you can even [customize it with Tailwind classes](https://github.com/meta/astryx#readme). {tailwind-css} is still number 36 overall, with about 7,600 new stars, almost the same as last year, while StyleX gained about 1,600. The king will keep its crown for a long time, but it's good to see another approach getting attention.
+You don't have to write StyleX to use Astryx, and you can even [customize it with Tailwind classes](https://github.com/meta/astryx#readme). {tailwind-css} is still number 36 overall, with about 7,600 new stars, almost the same as last year, while StyleX gained about 1,600. The king will keep its crown for a long time, but it's good to see another approach getting attention.

@@ -11,7 +11,7 @@ At number 2, {vinext} also comes from Cloudflare, but the story is very differen
 
 It quickly became a new round of the fight between Cloudflare and Vercel. Two days later, the CEO of Vercel [announced](https://officechai.com/ai/after-cloudflare-created-vercels-next-js-in-a-week-using-ai-vercel-discloses-7-bugs-in-the-new-framework) that his team had found 7 security issues in this "vibe-coded framework".
 
-Is it here to stay? [Version 1.0](https://blog.cloudflare.com/vinext-nextjs-on-vite/) came in September, and Cloudflare says that customers use it in production. But about 80% of its stars came before the end of March, and it has to follow every change made by Next.js, with agents doing a big part of the job. Its long-term future is still an open question.
+[Version 1.0](https://blog.cloudflare.com/vinext-nextjs-on-vite/) came in September, and Cloudflare says that customers use it in production. But about 80% of its stars came before the end of March, and it has to follow every change made by Next.js, with agents doing a big part of the job. Its long-term future is still an open question.
 
 The original is just behind, at number 3. Next.js had a busy year, from Instant Navigations in [version 16.3](https://nextjs.org/blog/next-16-3) to faster builds in [version 16.5](https://nextjs.org/blog/next-16-5). And it goes its own way: the next major version will [only support Turbopack](https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack), its own bundler, when most of the ecosystem chose Vite.
 

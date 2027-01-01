@@ -100,10 +100,5 @@
     "key": "ssg",
     "count": 10,
     "availableComments": []
-  },
-  {
-    "key": "graphql",
-    "count": 10,
-    "availableComments": []
   }
 ]
