@@ -77,6 +77,11 @@ const artwork = `url("${bannerUrl}")`;
     text-shadow: 0 2px #632306;
   }
 
+  /* Do not break lines inside a katakana word */
+  h1:lang(ja) {
+    word-break: keep-all;
+  }
+
   .hero :global(.edition-control) {
     min-height: 44px;
     border: 1px solid transparent;
