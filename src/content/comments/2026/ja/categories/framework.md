@@ -3,7 +3,7 @@ id: framework
 language: ja
 ---
 
-安定した1年を過ごした{react}が、今年も1位です。Reactは、独立した組織である[React Foundation](https://react.dev/blog/2026/02/24/the-react-foundation)に移りました。また、[React 19.3](https://react.dev/blog/2026/09/09/react-19-3)で`ViewTransition`コンポーネントが安定版になりました。ページの一部をこのコンポーネントで囲むと、表示、移動、消去のときにReactがアニメーションを付けます。
+安定した1年を過ごした{react}が、今年も1位です。Reactは、独立した組織である[React Foundation](https://react.dev/blog/2026/02/24/the-react-foundation)に移りました。今年の主なリリースは[React 19.3](https://react.dev/blog/2026/09/09/react-19-3)だけで、2つの画面を切り替えるアニメーションを作りやすくなりました。動きが多かったのは、React本体よりもその周辺です。すぐ下の「React エコシステム」をご覧ください。
 
 #### 5年ぶりのメジャーバージョン、Solid 2.0
 

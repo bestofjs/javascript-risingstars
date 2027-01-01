@@ -11,7 +11,7 @@ language: ja
 
 これをきっかけに、CloudflareとVercelの争いがすぐに再燃しました。2日後、VercelのCEOは、この「バイブコーディングで作られたフレームワーク」に自社チームが7件のセキュリティ問題を見つけたと[発表しました](https://officechai.com/ai/after-cloudflare-created-vercels-next-js-in-a-week-using-ai-vercel-discloses-7-bugs-in-the-new-framework)。
 
-vinextは定着するのでしょうか？9月に[バージョン1.0](https://blog.cloudflare.com/vinext-nextjs-on-vite/)が登場し、Cloudflareによると、顧客が本番環境で使っています。しかし、スターの約80%は3月末までに集まったものです。Next.jsの変更にすべて追従する必要もあり、その作業の多くをエージェントが担っています。長期的にどうなるかは、まだわかりません。
+9月に[バージョン1.0](https://blog.cloudflare.com/vinext-nextjs-on-vite/)が登場し、Cloudflareによると、顧客が本番環境で使っています。しかし、スターの約80%は3月末までに集まったものです。Next.jsの変更にすべて追従する必要もあり、その作業の多くをエージェントが担っています。長期的にどうなるかは、まだわかりません。
 
 本家のNext.jsは、すぐ後ろの3位です。[バージョン16.3](https://nextjs.org/blog/next-16-3)のInstant Navigationsや、[バージョン16.5](https://nextjs.org/blog/next-16-5)のビルド高速化など、忙しい1年でした。独自路線も進めています。エコシステムの大半がViteを選ぶ中、次のメジャーバージョンは自社のバンドラーである[Turbopackだけをサポート](https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack)します。
 

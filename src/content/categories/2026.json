@@ -31,7 +31,7 @@
     "tags": ["react"],
     "count": 20,
     "excluded": ["react", "react-native", "storybook", "trpc", "expo"],
-    "availableComments": ["en"]
+    "availableComments": ["en", "ja"]
   },
   {
     "key": "nodejs-framework",
