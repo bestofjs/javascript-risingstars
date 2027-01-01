@@ -5,6 +5,8 @@ language: zh
 
 《JavaScript 明日之星》十岁啦！🎂
 
-在 2016 年，{vuejs} 带着 26000 个星标夺得了首期桂冠！在 2026 年，AI 智能体之年，{openclaw} 获得了几乎 40 万星标！
+In 2016, {vuejs} won our first edition with 26,000 stars. This year, {openclaw}, an AI agent, gained nearly 400,000. So much has changed that I asked myself: do we still need this ranking, now that agents can choose our tools for us?
 
-这个数字大约是非 AI 类别中顶级项目 {remotion} 的 7 倍。为了让总榜保持参考价值，AI 项目现在只出现在 AI 榜单中；该榜单紧随总榜之后，并已扩充至 30 个项目。
+I believe we do. An agent can pick a library in seconds, but we are the ones who live with that choice. Knowing our tools still matters.
+
+AI projects now play on a different scale, so this year we took them out of the Overall ranking and extended the AI ranking to 30 projects. That leaves room for everything else that happened in JavaScript. And a lot happened!

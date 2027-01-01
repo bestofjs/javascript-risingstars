@@ -3,7 +3,7 @@ id: framework
 language: zh
 ---
 
-在这个稳定之年，{react} 再次稳居第一。它有了一个新的归属 —— 独立的 [React 基金会](https://react.dev/blog/2026/02/24/the-react-foundation)。此外，[React 19.3](https://react.dev/blog/2026/09/09/react-19-3) 还将 `ViewTransition` 组件纳入了稳定版本：你只需用它包裹页面的一部分，当该部分出现、移动或消失时，React 便会自动为其添加动画效果。
+{react} is number 1 again, in a year of stability. It has a new home, the independent [React Foundation](https://react.dev/blog/2026/02/24/the-react-foundation), and one main release, [React 19.3](https://react.dev/blog/2026/09/09/react-19-3), which makes animations between two views easier. Most of the action was around React rather than inside it: see the React ecosystem, just below.
 
 #### 时隔五年，Solid 2.0
 

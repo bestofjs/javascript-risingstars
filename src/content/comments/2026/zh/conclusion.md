@@ -5,7 +5,9 @@ language: zh
 
 十年前，在我们[第一期](https://risingstars.js.org/2016/en) 的总结中，我们写道：“虽然 2016 年出现了‘JS 疲劳’，也发生了戏剧性的事件……”。当时我们已经疲于在各种框架和构建工具中做出选择。
 
-在 2026 年，框架之间的斗争已经结束。Remix 团队的 Brooks Lybrand 在他的文章 [框架还重要吗？](https://brookslybrand.com/posts/do-frameworks-matter-anymore/) 中对此进行了讨论：
+Ten years ago, choosing a framework could feel like the biggest decision in a project. Today, an agent can get you started in one you barely know. You might feel that choice later, when you need to track down a slow page or deploy an update.
+
+Brooks Lybrand, from the Remix team, writes about where that fatigue went in [Do frameworks matter anymore?](https://brookslybrand.com/posts/do-frameworks-matter-anymore/):
 
 > 大家终于可以摆脱“JavaScript 疲劳”了 —— 这可真是太好了，毕竟我们都知道，大家早已对那种“AI 炒作”与“末日论”交替循环的局面感到疲惫不堪。
 
@@ -35,12 +37,12 @@ Deno 则有不同的结局。他们整个团队在十月 [加入了 Cloudflare](
 
 写代码的成本变低了，但仍然需要人类投入时间来审查代码。
 
-#### 2027 年会发生什么？
+#### What will 2027 bring?
 
-今年不赌了！如今世道比以往任何时候都更加疯狂，人们的看法也呈现出极大的分歧——从极度悲观到极度乐观，跨度非常之大。
+No bets this year! Two things I'm watching are how people learn web development and what experienced developers can build with AI.
 
-从悲观的角度来看，你可以阅读 [Web 开发教育之死](https://molily.de/web-dev-education/)。那些教我们 Web 开发的引路人，如今已经无法以此谋生了，因为开发者们有问题都去问 AI 了。Axel Rauschmayer 就是其中之一，他从 2005 年开始就致力于讲解 JavaScript，但如今他出书已经没有收入了。而他著名的 2ality 博客也已 [暂时下线](https://2ality.com)。
+As more developers turn to AI for answers, what happens to the people who taught us the web? [The death of web development education](https://molily.de/web-dev-education/) looks at what's changing. Axel Rauschmayer has explained JavaScript since 2005. His income from books went to zero, and his 2ality blog is [temporarily offline](https://2ality.com).
 
-从积极的一面来看，人工智能能够放大优秀的开发者的能力。如果你知道该做什么，也知道如何评判结果，那么即便你只有一个人，你也能走得更远。但这也意味着一种“滚雪球效应”：原本就领先的人会越来越领先，与仍在学习的人之间的差距可能会越拉越大。
+If you know what to build and how to judge the result, AI can help you go further on your own. I wonder how people who are just starting out will learn to make those judgments as more of the code is written for them.
 
-两种说法同时成立，或许这就是我们感到如此疲惫的原因。“JavaScript 疲劳”并未持续下去：{react}、{vuejs} 和 {nodejs} 在 2016 年时就已经存在，如今它们依然活跃。这一轮热潮过后还将剩下什么呢？明年见！
+Back in 2016, {react}, {vuejs} and {nodejs} were already part of the picture. They're still here, even as the way we work with them changes. What will we be glad we learned about our tools when we look back on 2027? See you next year!
