@@ -272,6 +272,14 @@ const hasComment = !availableComments || availableComments.includes(language);
     border-color: var(--active-color);
     color: var(--active-color);
   }
+  .show-more-button[hx-get] {
+    position: relative;
+    padding-inline: 2rem;
+  }
+  .show-more-button > :global(.htmx-indicator) {
+    position: absolute;
+    inset-inline-end: 0.5rem;
+  }
   .show-more-button:hover {
     background: var(--active-color);
     color: var(--white);
