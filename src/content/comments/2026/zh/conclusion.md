@@ -13,9 +13,9 @@ Remix 团队的 Brooks Lybrand 在他的文章 [框架还重要吗？](https://b
 
 我认为大家都已经有所察觉，各种工具的迭代速度都快得惊人：新模型、新功能、新工作流……春天刚学的东西，可能到了秋天就已经过时了。
 
-#### Rewriting a framework in one week
+#### 一周时间重写一个框架
 
-With AI, copying an existing project has never been so cheap.
+在 AI 的协助下，复制一个已有的项目从未有如此低廉的成本。
 
 最好的例子就是 {vinext}，后端类的第二名：一位工程师加上一个 AI 只需要 [一周时间，以及约 1100 美元的 token 费用](https://blog.cloudflare.com/vinext) 来重建 {nextjs} 的 API。放在几年前，根本没人会去尝试！
 
@@ -23,13 +23,13 @@ With AI, copying an existing project has never been so cheap.
 
 > 窃取创意确实变得前所未有的容易，然而人们所推出的产品，其打磨程度却也前所未有的匮乏。
 
-#### Open source teams join big companies
+#### 开源项目组加入了大公司
 
 今年，{astro} 和 {vite} 的团队陆续加入了 Cloudflare。Vercel 在七月 [收购](https://vercel.com/blog/vercel-acquires-better-auth) 了 {better-auth} 团队 —— 这个项目曾是我们去年的特别推荐。该项目将持续保持免费和开源。
 
 Deno（our [overall winner in 2020](https://risingstars.js.org/2020/en)）则有不同的结局。他们整个团队在十月 [加入了 Cloudflare](https://deno.com/blog/cloudflare)，参与 Cloudflare Workers 平台的开发。该运行时环境还将获得为期一年的修复更新，此后团队将停止对其进行开发。在我看来，这是一个合理的决定：既生 {bun}，何生 Deno？二者处在相似的领域，容不下两者并存。不过，我们应该对 Deno 的贡献给予肯定：它从一开始就支持直接运行 TypeScript，而如今 Node.js 也具备了这一能力。
 
-#### Security and tired maintainers
+#### 安全问题和疲倦的维护者们
 
 我们去年曾提及针对 npm 软件包的攻击，今年也并未停止：甚至连 Axios 也在 3 月份[遭到了入侵](https://unit42.paloaltonetworks.com/monitoring-npm-supply-chain-attacks/)。
 
@@ -37,15 +37,16 @@ Deno（our [overall winner in 2020](https://risingstars.js.org/2020/en)）则有
 
 > 因为 AI，我禁用了我全部仓库的全部外部拉取请求。我们所熟知的“开源”，曾有过一段美好的时光，但如今已成往事。
 
-#### What's next?
+#### 接下来呢？
 
-Developers now ask AI instead of reading books and blogs, and the people who taught us the web [pay the price](https://molily.de/web-dev-education/). Axel Rauschmayer has explained JavaScript since 2005: his income from books went to zero, and his 2ality blog is [temporarily offline](https://2ality.com).
+如今，开发者不再阅读书籍和博客，而是转而向人工智能寻求答案。而那些曾引领我们入门互联网的引路人，则为此[付出了代价](https://molily.de/web-dev-education)。Axel Rauschmayer 从 2005 年起就在讲解 Javascript，但如今他出书的收入已经为零，并且他的 2ality 博客目前 [临时关闭](https://2ality.com)。
 
-On the other hand, AI gives incredible power to people who know what to build. One developer can now finish projects that needed a whole team. But you still have to choose the right tools, and to see when the result is wrong. The better you know the landscape, the better you can guide your agents.
+另一方面，对于那些明确知道要做什么的人来说，AI 赋予了他们惊人的能力。如今，一名开发者就能完成过去需要整个团队才能搞定的项目。不过，你依然需要选择正确的工具，并具备“产出结果是否正确”的判断力。你对相关领域了解得越深入，就越能更好地引导你的智能体。
 
-Agents also write more code than we can review, so I expect verification to be a big topic in 2027. Two ideas to explore:
+智能体所编写的代码量远远超出了我们的审核能力，因此我认为“验证”将成为 2027 年的一个重要议题。以下是两个值得探讨的方向：
 
-- **Property-based testing**: you describe a rule that must always be true, and the tool generates inputs to try to break it. [fast-check](https://github.com/dubzzz/fast-check) has done it for years, {tear} arrived in December, and [TanStack Oracles](https://github.com/TanStack/oracles) is made for coding agents.
-- **Proofs in the types**: with [gdp-ts](https://github.com/rauchg/gdp-ts), a sensitive function does not compile if you forgot to check the user's permissions.
+- **基于属性的测试**：你定义一条必须始终成立的规则，工具则会生成各种输入，试图打破这条规则。[fast-check](https://github.com/dubzzz/fast-check) 在该领域深耕多年；{tear} 于 12 月问世；而 [TanStack Oracles](https://github.com/TanStack/oracles) 则专为“编码智能体”打造。
 
-{react}, {vuejs} and {nodejs} were already there in 2016, and they are still here. So are we! See you next year!
+- **类型层面的证明**：使用 [gdp-ts](https://github.com/rauchg/gdp-ts)，如果遗漏了对用户权限的检查，敏感函数将无法通过编译。
+
+{React}、{Vue.js} 和 {Node.js} 在 2016 年时就已经存在，如今它们依然活跃。我们也一样！明年见！
