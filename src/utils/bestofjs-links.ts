@@ -1,7 +1,5 @@
 import type { Category, Pill, Tag } from "~/schema";
 
-const UTM_SOURCE = "utm_source=risingstars";
-
 // Tags that no longer exist on Best of JS or have 0 active projects
 const TAGS_WITHOUT_LIVE_RANKING = new Set([
   "isomorphic",
@@ -21,15 +19,15 @@ export type TagLink = {
 };
 
 export function getBestOfJsTrendingUrl() {
-  return `https://bestofjs.org/projects?sort=monthly&${UTM_SOURCE}`;
+  return "https://bestofjs.org/projects?sort=monthly";
 }
 
 export function getBestOfJsMonthlyRankingsUrl() {
-  return `https://bestofjs.org/rankings/monthly?${UTM_SOURCE}`;
+  return "https://bestofjs.org/rankings/monthly";
 }
 
 export function getBestOfJsTagUrl(code: string) {
-  return `https://bestofjs.org/projects?tags=${encodeURIComponent(code)}&sort=monthly&${UTM_SOURCE}`;
+  return `https://bestofjs.org/projects?tags=${encodeURIComponent(code)}&sort=monthly`;
 }
 
 export function getTagsByCode(tags: Tag[]): Map<string, string> {

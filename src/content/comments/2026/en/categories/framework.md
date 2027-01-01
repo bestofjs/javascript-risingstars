@@ -3,7 +3,7 @@ id: framework
 language: en
 ---
 
-{react} is number 1 again, in a year of stability. It has a new home, the independent [React Foundation](https://react.dev/blog/2026/02/24/the-react-foundation), and [React 19.3](https://react.dev/blog/2026/09/09/react-19-3) made the `ViewTransition` component stable: you wrap a part of your page, and React animates it when it appears, moves or disappears.
+{react} is number 1 again, in a year of stability. It has a new home, the independent [React Foundation](https://react.dev/blog/2026/02/24/the-react-foundation), and one main release, [React 19.3](https://react.dev/blog/2026/09/09/react-19-3), which makes animations between two views easier. Most of the action was around React rather than inside it: see the React ecosystem, just below.
 
 #### Solid 2.0, five years later
 
