@@ -1,8 +1,8 @@
-[![image](public/img/2025/en/rising-stars.png)](https://risingstars.js.org/)
+[![image](public/img/2026/en/rising-stars.png)](https://risingstars.js.org/)
 
 # JavaScript Rising Stars
 
-An overview of JavaScript in 2025: trends about frontend, backend and fullstack frameworks, React and Vue.js ecosystems, build tools, AI tools, testing, state management...
+An overview of the JavaScript landscape in 2026: the rise of AI agents, frameworks, the React ecosystem, tooling, and the stories behind them.
 
 ## Contributors
 

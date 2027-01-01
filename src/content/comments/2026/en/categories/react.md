@@ -3,24 +3,26 @@ id: react
 language: en
 ---
 
-You can read the stories of {remotion} and {astryx}, the top 2, in the Overall ranking. Here, let's talk about the trend behind many of these projects: agents write React now.
+{remotion} and {astryx} take the first two places. We cover both in the Overall ranking, so let's start with number 3.
 
-They even influence technical choices. In August, we learned that Cursor had moved most of its app [from Solid to React](https://x.com/poteto/status/2089227731305464150). One of the reasons: agents were "quite bad at writing good Solid code". It's a big advantage for {react}, and a challenge for every new framework.
+#### shadcn/ui moves to Base UI
 
-#### Who checks the code?
+{shadcnui} gained 28,000 stars, even more than last year. In July, [Base UI replaced Radix](https://ui.shadcn.com/docs/changelog/2026-07-base-ui-default) as the default for new projects. These are the libraries that handle the behavior and the accessibility of the components. Radix is still supported, so you don't have to migrate.
 
-Writing React is easy for an agent. Writing good React is another story!
+The same month, [React Aria](https://ui.shadcn.com/docs/changelog/2026-07-react-aria) became the third option. This library from Adobe is often praised for its accessibility, and you can now use it with all the shadcn/ui styles.
 
-This is the idea of {react-doctor}, a newcomer at number 7: "Your agent writes bad React. This catches it". It scans your project to find problems with state, effects, performance, security or accessibility. You can run it yourself, on every pull request, or let your agent use it as a skill. Note that telemetry is on by default, but you can turn it off.
+If you want to migrate to Base UI, the [shadcn/ui skill](https://ui.shadcn.com/docs/changelog/2026-03-cli-v4) can guide your coding agent to convert the components one by one. The team preferred a skill to a codemod because the code is in your project, and you may have customized it.
 
-{shadcnui}, number 3, tries to avoid the mistakes in the first place. Since March, [its own skill](https://ui.shadcn.com/docs/changelog/2026-03-cli-v4) teaches agents how to use the components.
+#### React and coding agents
 
-Then in July, [Base UI replaced Radix](https://ui.shadcn.com/docs/changelog/2026-07-base-ui-default) as the default for new projects. You don't have to migrate, but if you want to, there is a skill for that too: your agent converts the components one by one. Why not a classic migration script? "Because you own the code", and you may have changed it.
+Agents have become very good at writing React, and it starts to influence technical choices. In August, Lauren Tan from Cursor explained that they had moved most of their app [from Solid to React](https://x.com/poteto/status/2089227731305464150). One of the reasons: agents were "quite bad at writing good Solid code".
 
-#### React Compiler goes to Rust
+{react-doctor}, number 7, checks React code for problems with state, effects, performance, security and accessibility. You can run it on every pull request, or install it as a skill for your agent. Its slogan, "Your agent writes bad React", already sounds a bit dated to me, but automatic checks are useful whoever writes the code. Telemetry is on by default, and you can turn it off.
 
-React Compiler optimizes your components automatically, so you don't need to write `useMemo` and `useCallback` by hand. In June, the team merged [a Rust version](https://github.com/facebook/react/pull/36173) to make builds faster. It's still experimental, and here again agents did a lot of the work: the architecture was guided by humans, but most of the code was written by AI.
+#### React Compiler in Rust
 
-#### What's next?
+React Compiler optimizes your components at build time, so you don't need to write `useMemo` and `useCallback` by hand. In June, the team merged [a Rust version](https://github.com/facebook/react/pull/36173) to make builds faster. It's still experimental. Most of the code was written by AI, with an architecture guided by humans.
 
-With {json-render}, number 6, AI builds the interface while your app is running. You define the components it can use, and it combines them to answer the user. Almost half of its stars came in January, the month of its launch. Is it just a launch effect, or the future of our interfaces? Let's see next year!
+#### json-render
+
+{json-render}, number 6, is an experiment from Vercel to let AI generate user interfaces. You define a catalog of components, the model returns JSON that describes how to combine them, and your app renders the result. The model can only use what is in your catalog, so the interface stays consistent with your design. Almost half of its stars came in January, the month of its launch.
