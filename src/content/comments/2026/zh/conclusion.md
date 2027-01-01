@@ -19,7 +19,7 @@ Remix 团队的 Brooks Lybrand 在他的文章 [框架还重要吗？](https://b
 
 最好的例子就是 {vinext}，后端类的第二名：一位工程师加上一个 AI 只需要 [一周时间，以及约 1100 美元的 token 费用](https://blog.cloudflare.com/vinext) 来重建 {nextjs} 的 API。放在几年前，根本没人会去尝试！
 
-但是一个速成的复制品并不是一个优质的产品。就像 Shadecn 在八月 [所写](https://x.com/shadcn/status/2085163855408214356) ：
+但是一个速成的复制品并不是一个优质的产品。就像 shadecn 在八月 [所写](https://x.com/shadcn/status/2085163855408214356) ：
 
 > 窃取创意确实变得前所未有的容易，然而人们所推出的产品，其打磨程度却也前所未有的匮乏。
 
@@ -27,7 +27,7 @@ Remix 团队的 Brooks Lybrand 在他的文章 [框架还重要吗？](https://b
 
 今年，{astro} 和 {vite} 的团队陆续加入了 Cloudflare。Vercel 在七月 [收购](https://vercel.com/blog/vercel-acquires-better-auth) 了 {better-auth} 团队 —— 这个项目曾是我们去年的特别推荐。该项目将持续保持免费和开源。
 
-Deno（our [overall winner in 2020](https://risingstars.js.org/2020/en)）则有不同的结局。他们整个团队在十月 [加入了 Cloudflare](https://deno.com/blog/cloudflare)，参与 Cloudflare Workers 平台的开发。该运行时环境还将获得为期一年的修复更新，此后团队将停止对其进行开发。在我看来，这是一个合理的决定：既生 {bun}，何生 Deno？二者处在相似的领域，容不下两者并存。不过，我们应该对 Deno 的贡献给予肯定：它从一开始就支持直接运行 TypeScript，而如今 Node.js 也具备了这一能力。
+Deno（我们 [2020 年的年度总冠军](https://risingstars.js.org/2020/en)）则有不同的结局。他们整个团队在十月 [加入了 Cloudflare](https://deno.com/blog/cloudflare)，参与 Cloudflare Workers 平台的开发。该运行时环境还将获得为期一年的修复更新，此后团队将停止对其进行开发。在我看来，这是一个合理的决定：既生 {bun}，何生 Deno？二者处在相似的领域，容不下两者并存。不过，我们应该对 Deno 的贡献给予肯定：它从一开始就支持直接运行 TypeScript，而如今 Node.js 也具备了这一能力。
 
 #### 安全问题和疲倦的维护者们
 
@@ -49,4 +49,4 @@ Deno（our [overall winner in 2020](https://risingstars.js.org/2020/en)）则有
 
 - **类型层面的证明**：使用 [gdp-ts](https://github.com/rauchg/gdp-ts)，如果遗漏了对用户权限的检查，敏感函数将无法通过编译。
 
-{React}、{Vue.js} 和 {Node.js} 在 2016 年时就已经存在，如今它们依然活跃。我们也一样！明年见！
+{react}、{vuejs} 和 {nodejs} 在 2016 年时就已经存在，如今它们依然活跃。我们也一样！明年见！
