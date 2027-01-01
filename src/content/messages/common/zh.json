@@ -41,7 +41,7 @@
   },
   "trending": {
     "trending_now": "当前热门",
-    "trending_now_aria": "当前热门：Best of JS 的 {{name}}",
+    "trending_now_aria": "当前热门：Best of JS 上的 {{name}}",
     "all_projects": "全部项目"
   },
   "next_race": {

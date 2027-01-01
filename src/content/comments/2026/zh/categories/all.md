@@ -33,8 +33,8 @@ language: zh
 
 #### 季军： {astryx}
 
-{astryx} 是 Meta 内部用了八年的设计系统，[在今年六月开源了](https://astryx.atmeta.com/blog/introducing-astryx)。它包含 150 多个 React 组件、主题和模板，还提供了一个命令行工具（CLI），方便开发者查找所需组件并查阅其 API。与 {shadcnui} 不同 —— 后者采用“复制组件代码并自行掌控”的模式 —— Astryx 则是通过安装软件包来使用，并可获取后续更新。不过，Astryx 目前仍处于测试阶段，且要求使用 React 19。
+{astryx} 是 Meta 内部用了八年的设计系统，[在今年六月开源了](https://astryx.atmeta.com/blog/introducing-astryx)。它包含 150 多个 React 组件、主题和模板，还提供了一个 CLI 工具，智能体可以以此查找所需组件并查阅其 API。与 {shadcnui} 不同 —— 后者采用“复制组件代码并自行掌控”的模式 —— Astryx 则是通过安装软件包来使用，并可获取后续更新。不过，Astryx 目前仍处于测试阶段，且要求使用 React 19。
 
 在底层它使用同样来自 Meta 的 {stylex} 构建：你以 JavaScript 形式编写样式，这些样式会被编译为原子化 CSS。
 
-那么，我们是否正在进入“后 Tailwind CSS”时代呢？先别急！使用 Astryx 并不意味着必须编写 StyleX 代码，你甚至可以[利用 Tailwind 类名对其进行自定义](https://github.com/meta/astryx#readme)。{tailwind-css} 依然稳居总榜第 36 位，今年获得了约 7600 星标，与去年基本持平。而 StyleX 则新增了约 1600 颗星。Tailwind CSS 的霸主地位短期内恐怕难以撼动，但能看到另一种技术方案受到关注，终归是一件好事。
+那么，我们是否正在进入“后 Tailwind CSS”时代呢？先别急！使用 Astryx 并不意味着必须编写 StyleX 代码，你甚至可以[利用 Tailwind 类名对其进行自定义](https://github.com/meta/astryx#readme)。{tailwind-css} 依然稳居总榜第 36 位，今年获得了约 7600 星标，与去年基本持平。而 StyleX 则新增了约 1600 颗星。Tailwind CSS 还会长期稳坐霸主地位，难以撼动。但能看到另一种技术方案受到关注，终归是一件好事。

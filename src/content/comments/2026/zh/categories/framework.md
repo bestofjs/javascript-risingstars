@@ -3,7 +3,7 @@ id: framework
 language: zh
 ---
 
-今年，{react} 再次稳居第一。它有了一个新的归宿 —— 独立的 [React 基金会](https://react.dev/blog/2026/02/24/the-react-foundation)。此外，[React 19.3](https://react.dev/blog/2026/09/09/react-19-3) 还将 `ViewTransition` 组件纳入了稳定版本：你只需用它包裹页面的一部分，当该部分出现、移动或消失时，React 便会自动为其添加动画效果。
+在这个稳定之年，{react} 再次稳居第一。它有了一个新的归属 —— 独立的 [React 基金会](https://react.dev/blog/2026/02/24/the-react-foundation)。此外，[React 19.3](https://react.dev/blog/2026/09/09/react-19-3) 还将 `ViewTransition` 组件纳入了稳定版本：你只需用它包裹页面的一部分，当该部分出现、移动或消失时，React 便会自动为其添加动画效果。
 
 #### 时隔五年，Solid 2.0
 
@@ -13,10 +13,10 @@ Solid 普及了“信号”（Signal）这个概念，当页面中的某个值�
 
 这对你的智能体也有帮助：在开发过程中，Solid 能够检测出常见的响应式错误，并告诉你这些错误在哪，以及如何修复。
 
-那么，代价是什么呢。Solid 引入了大量的破坏性更新。这份 [对比分析报告](https://component-party.dev/compare/solid1-vs-solid2/) 可以帮助你了解具体的更新内容。
+那么，代价是什么呢。Solid 引入了大量的破坏性变更。这份 [并排对比报告](https://component-party.dev/compare/solid1-vs-solid2/) 可以很好地看出两者有哪些不同。
 
 #### Svelte 和 Vue.js
 
 {svelte} 是第二名，刚刚庆祝了它的十周岁生日 🎂。主要的发布内容是 [SvelteKit 3](https://svelte.dev/blog/sveltekit-3-is-here)，他们团队对其的描述是“同样的框架，经历了进一步的打磨”。
 
-{vuejs} 今年是第三名，依然在为 3.6 版本准备中。它的 Vapor 模式（一种可选的编译组件的模式，无需操作虚拟 DOM）在七月已经[功能完备](https://github.com/vuejs/core/releases/tag/v3.6.0-rc.1)，但还没发布稳定版本。这值得在 2027 年重点关注！
+{vuejs} 今年是第三名，依然在为 3.6 版本准备中。它的 Vapor 模式 —— 一种可选的编译组件的模式，不依赖虚拟 DOM —— 在七月已经[功能完备](https://github.com/vuejs/core/releases/tag/v3.6.0-rc.1)，但还没发布稳定版本。这值得在 2027 年重点关注！

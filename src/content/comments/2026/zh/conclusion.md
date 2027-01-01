@@ -3,7 +3,7 @@ id: conclusion
 language: zh
 ---
 
-十年前，在我们[第一期](https://risingstars.js.org/2016/en) 的总结中，我们写道：“虽然 2016 年出现了“JS 疲劳”，也发生了戏剧性的事件”。当时我们已经疲于在各种框架和构建工具中做出选择。
+十年前，在我们[第一期](https://risingstars.js.org/2016/en) 的总结中，我们写道：“虽然 2016 年出现了‘JS 疲劳’，也发生了戏剧性的事件……”。当时我们已经疲于在各种框架和构建工具中做出选择。
 
 在 2026 年，框架之间的斗争已经结束。Remix 团队的 Brooks Lybrand 在他的文章 [框架还重要吗？](https://brookslybrand.com/posts/do-frameworks-matter-anymore/) 中对此进行了讨论：
 
@@ -13,9 +13,9 @@ language: zh
 
 #### 重写成本低，打磨价更高
 
-最好的例子就是 {vinext}，后端类的第二名：一位工程师加上一个 AI 只需要 [一周时间和大约 1100 美元的 token 额度](https://blog.cloudflare.com/vinext) 来重建 {nextjs} 的 API。这在几年前还从没人尝试过！
+最好的例子就是 {vinext}，后端类的第二名：一位工程师加上一个 AI 只需要 [一周时间，以及约 1100 美元的 token 费用](https://blog.cloudflare.com/vinext) 来重建 {nextjs} 的 API。放在几年前，根本没人会去尝试！
 
-但是一个速成的复制品并不是一个优质的产品。就像 Shadecn 在八月的 [文章](https://x.com/shadcn/status/2085163855408214356) 中写的：
+但是一个速成的复制品并不是一个优质的产品。就像 Shadecn 在八月 [所写](https://x.com/shadcn/status/2085163855408214356) ：
 
 > 窃取创意确实变得前所未有的容易，然而人们所推出的产品，其打磨程度却也前所未有的匮乏。
 
@@ -23,24 +23,24 @@ language: zh
 
 今年，{astro} 和 {vite} 的团队陆续加入了 Cloudflare。Vercel 在七月 [收购](https://vercel.com/blog/vercel-acquires-better-auth) 了 {better-auth} 团队 —— 这个项目曾是我们去年的特别推荐。该项目将持续保持免费和开源。
 
-Deno 则有不同的结局。他们整个团队在十月 [加入了 Cloudflare](https://deno.com/blog/cloudflare)，为 Cloudflare Workers 工作。该运行时环境还将获得为期一年的修复更新，此后团队将停止对其进行开发。在我看来，这是一个合乎逻辑的举动：既生 {Bun}，何生 Deno？二者要解决的问题类似，一山难容二虎。不过，我们应该对 Deno 的贡献给予肯定：它从一开始就支持直接运行 TypeScript，而如今 Node.js 也具备了这一能力。
+Deno 则有不同的结局。他们整个团队在十月 [加入了 Cloudflare](https://deno.com/blog/cloudflare)，参与 Cloudflare Workers 平台的开发。该运行时环境还将获得为期一年的修复更新，此后团队将停止对其进行开发。在我看来，这是一个合理的决定：既生 {bun}，何生 Deno？二者处在相似的领域，容不下两者并存。不过，我们应该对 Deno 的贡献给予肯定：它从一开始就支持直接运行 TypeScript，而如今 Node.js 也具备了这一能力。
 
 #### 难点是什么
 
 信任问题。我们去年曾提及针对 npm 软件包的攻击，今年也并未停止：甚至连 Axios 也在 3 月份[遭到了入侵](https://unit42.paloaltonetworks.com/monitoring-npm-supply-chain-attacks/)。
 
-Axios 的维护者也疲倦了。Sindre Sorhus 是我们生态系统中最活跃、产出最丰富的开源作者之一，他在 10 月份也 [关上了门](https://x.com/sindresorhus/status/2105693826690298314)：
+开源项目的维护者们也有点累了。Sindre Sorhus 是我们生态系统中最活跃、产出最丰富的开源作者之一，他在 10 月份也 [关上了门](https://x.com/sindresorhus/status/2105693826690298314)：
 
 > 因为 AI，我禁用了我全部仓库的全部外部拉取请求。我们所熟知的“开源”，曾有过一段美好的时光，但如今已成往事。
 
-“写代码”这件事的成本变得越来越低，但“复查”仍然需要人类投入时间。
+写代码的成本变低了，但仍然需要人类投入时间来审查代码。
 
-#### 对 2027 有什么值得期待？
+#### 2027 年会发生什么？
 
 今年不赌了！如今世道比以往任何时候都更加疯狂，人们的看法也呈现出极大的分歧——从极度悲观到极度乐观，跨度非常之大。
 
-从悲观的角度来看，你可以阅读 [互联网开发教育之死](https://molily.de/web-dev-education/)。那些引领我们踏入互联网大门的引路人，如今已经无法以此谋生了，因为开发者们有问题都去问 AI 了。Axel Rauschmayer 就是其中之一，他从 2005 年开始就致力于讲解 JavaScript，但如今他来自于书籍的收入已将至 0。而他著名的 2ality 博客也已 [暂时下线](https://2ality.com)。
+从悲观的角度来看，你可以阅读 [Web 开发教育之死](https://molily.de/web-dev-education/)。那些教我们 Web 开发的引路人，如今已经无法以此谋生了，因为开发者们有问题都去问 AI 了。Axel Rauschmayer 就是其中之一，他从 2005 年开始就致力于讲解 JavaScript，但如今他出书已经没有收入了。而他著名的 2ality 博客也已 [暂时下线](https://2ality.com)。
 
-从积极的一面来看，人工智能能够放大优秀的开发者的能力。如果你已经明确了你的目标，也知道结果应该是什么样，那么即便你只有一个人，你也能走得更远。但这也意味着一种“滚雪球效应”：原本就领先的人会越来越领先，与仍在学习的人之间的差距可能会越拉越大。
+从积极的一面来看，人工智能能够放大优秀的开发者的能力。如果你知道该做什么，也知道如何评判结果，那么即便你只有一个人，你也能走得更远。但这也意味着一种“滚雪球效应”：原本就领先的人会越来越领先，与仍在学习的人之间的差距可能会越拉越大。
 
-两种说法同时成立，或许这就是我们感到如此疲惫的原因。“JavaScript 疲劳”并未持续下去：{react}、{vuejs} 和 {nodejs} 在 2016 年时就已经存在，如今它们依然活跃。这一轮热潮过后还将剩下什么呢？让我们明年见！
+两种说法同时成立，或许这就是我们感到如此疲惫的原因。“JavaScript 疲劳”并未持续下去：{react}、{vuejs} 和 {nodejs} 在 2016 年时就已经存在，如今它们依然活跃。这一轮热潮过后还将剩下什么呢？明年见！
