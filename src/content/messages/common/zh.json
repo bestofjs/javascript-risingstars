@@ -13,7 +13,7 @@
     "translators": "翻译"
   },
   "footer": {
-    "about": "JavaScript Rising Stars 根据项目每年新增的 GitHub 星标数进行排名，数据来自 Best of JS。",
+    "about": "《JavaScript 明日之星》根据项目每年新增的 GitHub 星标数进行排名，数据来自 Best of JS。",
     "trends": "在 Best of JS 上查看趋势",
     "hosting": "由 {{provider}} 提供托管"
   },
@@ -34,8 +34,22 @@
     "trends": "{{year}} 趋势",
     "allYears": "按年度",
     "data": "GitHub 数据",
-    "stars_total": "star 总数",
+    "stars_total": "星标总数",
     "links": "链接",
+    "tags": "标签",
     "show_more": "查看更多"
+  },
+  "trending": {
+    "trending_now": "当前热门",
+    "trending_now_aria": "当前热门：Best of JS 上的 {{name}}",
+    "all_projects": "全部项目"
+  },
+  "next_race": {
+    "title": "关注 {{year}} 年榜单",
+    "description": "新一年的“明日之星”已崭露头角。在 Best of JS 上，随时查看哪些项目正备受关注。",
+    "archive_title": "看看当下流行什么",
+    "archive_description": "JavaScript 发展日新月异。看看今天哪些项目在 Best of JS 上获得了星标。",
+    "trending_button": "当前热门",
+    "monthly_link": "月度榜单"
   }
 }

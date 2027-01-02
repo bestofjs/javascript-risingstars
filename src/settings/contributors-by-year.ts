@@ -97,7 +97,9 @@ export const byYear: { [year: string]: unknown } = {
   },
   "2026": {
     authors: ["michaelrambeau"],
-    translators: {},
+    translators: {
+      zh: ["thebestxt"],
+    },
   },
 };
 
