@@ -13,8 +13,13 @@ const { language, year, projects, categories } = Astro.props;
 
 const { t } = await useTranslations(language, year);
 
-function getMinCount(count: number, index: number) {
-  return index === 0 ? Math.min(count, 10) : Math.min(count, 5);
+// The overall ranking spans the 2 columns, and so does AI in the editions where it comes right after
+function isFullWidth(category: Category, index: number) {
+  return index === 0 || (index === 1 && category.key === "ai");
+}
+
+function getMinCount(category: Category, index: number) {
+  return Math.min(category.count || 10, isFullWidth(category, index) ? 10 : 5);
 }
 ---
 
@@ -25,12 +30,12 @@ function getMinCount(count: number, index: number) {
       categories.map((item, i) => {
         const key = item.key.replace(/-/gi, "");
         return (
-          <li>
+          <li class:list={{ "full-width": isFullWidth(item, i) }}>
             <a class="toc-link" href={`#section-${item.key}`}>
               <span class="toc-link-label">{t(`categories.${key}`)}</span>
               <div class="toc-projects">
                 {projects[item.key]
-                  .slice(0, getMinCount(item.count || 10, i))
+                  .slice(0, getMinCount(item, i))
                   .map((project) => (
                     <ProjectAvatar project={project} size={30} />
                   ))}
@@ -40,7 +45,7 @@ function getMinCount(count: number, index: number) {
         );
       })
     }
-    <li>
+    <li class="full-width">
       <a class="toc-link toc-link-conclusion" href={`#conclusion`}>
         {t("conclusion")}
       </a>
@@ -62,9 +67,7 @@ function getMinCount(count: number, index: number) {
     margin: 0;
     padding: 0;
   }
-  /* Make introduction and conclusion span the 2 columns */
-  li:first-child,
-  li:last-child {
+  .full-width {
     grid-column: 1 / -1;
   }
 

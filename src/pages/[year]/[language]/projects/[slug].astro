@@ -34,14 +34,26 @@ const { projectsBySlug } = await fetchPageProps(year, language);
 const project = projectsBySlug.get(slug);
 invariant(project, `Project not found: ${slug}`);
 
-const rawItems = await getCollection("projects");
+const rawItems = await getCollection(
+  "projects",
+  ({ data }) => data.projects.length > 0,
+);
 
 const byYearData = orderBy(rawItems, ["id"], ["asc"]).map((item) => ({
   x: `'` + item.id.slice(2),
   y: item.data.projects.find((project) => project.slug === slug)?.delta || 0,
 }));
 
-const showByYearData = byYearData.filter((item) => item.y > 0).length > 1;
+// TODO: a gap means the project was not ranked that year, not that it gained no stars.
+// Remove the `hasGap` condition when the data includes `yearly`:
+// https://github.com/bestofjs/bestofjs/issues/608
+const firstRankedIndex = byYearData.findIndex((item) => item.y > 0);
+const hasGap = byYearData
+  .slice(firstRankedIndex)
+  .some((item) => item.y <= 0);
+
+const showByYearData =
+  !hasGap && byYearData.filter((item) => item.y > 0).length > 1;
 ---
 
 {

@@ -1,9 +1,7 @@
 ---
-import { getCollection } from "astro:content";
-import { orderBy } from "es-toolkit";
-
 import LoadingIndicator from "./loading-indicator.astro";
 import type { LanguageCode } from "~/schema";
+import { getAllCategories } from "~/settings";
 
 export interface Props {
   year: number;
@@ -13,23 +11,18 @@ export interface Props {
 
 const { language, year, category } = Astro.props;
 
-const years = await getAvailableYears();
+const categories = await getAllCategories();
+const years = categories
+  .filter(
+    (item) => item.language === language && item.category.key === category,
+  )
+  .map((item) => Number(item.year))
+  .sort((a, b) => a - b);
 const index = years.indexOf(year);
 const previousYear = index > 0 ? years[index - 1] : null;
 const nextYear = index < years.length - 1 ? years[index + 1] : null;
 const hasPreviousYear = previousYear !== null;
 const hasNextYear = nextYear !== null;
-
-async function getAvailableYears() {
-  const items = await getCollection("categories");
-  const categories = orderBy(
-    items.filter((item) => item.data.find((cat) => cat.key === category)),
-    ["id"],
-    ["asc"]
-  );
-
-  return categories.map((item) => parseInt(item.id, 10));
-}
 
 function getRequestURL(year?: number) {
   // Use a place holder when no year is provided, will be replace by htmx `path-params` extension

@@ -18,17 +18,17 @@ const artwork = `url("${bannerUrl}")`;
 ---
 
 <header class="hero">
-  {
-    availableLanguages.length > 1 && (
-      <div class="hero-tools">
+  <div class="hero-tools">
+    {
+      availableLanguages.length > 1 && (
         <LanguagePicker
           currentLanguage={language}
           year={year}
           languages={availableLanguages}
         />
-      </div>
-    )
-  }
+      )
+    }
+  </div>
   <div class="hero-artwork" style={{ "--edition-artwork": artwork }}>
     <h1>{t("header.title")}</h1>
   </div>
@@ -37,6 +37,7 @@ const artwork = `url("${bannerUrl}")`;
 
 <style>
   .hero {
+    --edition-control-min-height: 44px;
     display: grid;
     gap: 8px;
     padding-block: 12px 16px;
@@ -49,6 +50,7 @@ const artwork = `url("${bannerUrl}")`;
     justify-content: flex-end;
     width: 100%;
     max-width: 75rem;
+    min-height: var(--edition-control-min-height);
     margin-inline: auto;
     padding-inline: clamp(12px, 3vw, 24px);
   }
@@ -78,7 +80,7 @@ const artwork = `url("${bannerUrl}")`;
   }
 
   .hero :global(.edition-control) {
-    min-height: 44px;
+    min-height: var(--edition-control-min-height);
     border: 1px solid transparent;
     border-radius: 4px;
     background-color: #fff7eb;

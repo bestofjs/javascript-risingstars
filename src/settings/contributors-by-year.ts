@@ -95,6 +95,10 @@ export const byYear: { [year: string]: unknown } = {
       ja: ["naokihaba"],
     },
   },
+  "2026": {
+    authors: ["michaelrambeau"],
+    translators: {},
+  },
 };
 
 export function getContributorsByYear(year: number) {

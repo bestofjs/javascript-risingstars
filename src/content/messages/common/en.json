@@ -36,6 +36,20 @@
     "data": "GitHub data",
     "stars_total": "Total stars",
     "links": "Links",
+    "tags": "Tags",
     "show_more": "SHOW MORE"
+  },
+  "trending": {
+    "trending_now": "Trending now",
+    "trending_now_aria": "Trending now: {{name}} on Best of JS",
+    "all_projects": "All projects"
+  },
+  "next_race": {
+    "title": "Follow the {{year}} race",
+    "description": "The next Rising Stars are already gaining stars. See who's trending on Best of JS, all year round.",
+    "archive_title": "See what's trending now",
+    "archive_description": "JavaScript moves fast. See which projects are gaining stars on Best of JS today.",
+    "trending_button": "Trending now",
+    "monthly_link": "Monthly rankings"
   }
 }

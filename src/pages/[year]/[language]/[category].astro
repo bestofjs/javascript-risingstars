@@ -10,6 +10,7 @@ import ProjectList from "~/components/project-list.astro";
 import { fetchPageProps } from "~/fetch-page-props";
 import { languageCodeSchema, yearSchema } from "~/schema";
 import { getAllCategories } from "~/settings";
+import { getTagsByCode } from "~/utils/bestofjs-links";
 
 export const partial = true;
 export const prerender = true;
@@ -37,7 +38,11 @@ const {
   language,
 } = searchSchema.parse(Astro.params);
 
-const { projectsByTag, categories } = await fetchPageProps(year, language!);
+const { projectsByTag, categories, tags } = await fetchPageProps(
+  year,
+  language!,
+);
+const tagsByCode = getTagsByCode(tags);
 
 const projects = projectsByTag[categorySlug];
 const category = categories.find((cat) => cat.key === categorySlug);
@@ -51,14 +56,20 @@ const extraProjects = projects.slice(offset);
   year={year}
   language={language}
   category={category}
+  tags={tags}
 />
 
-<div class="extra-projects">
-  <ProjectList
-    projects={extraProjects}
-    year={year}
-    language={language}
-    offset={offset}
-    starDeltaReference={projects[0].delta}
-  />
-</div>
+{
+  !category.pills?.length && (
+    <div class="extra-projects">
+      <ProjectList
+        projects={extraProjects}
+        year={year}
+        language={language}
+        tagsByCode={tagsByCode}
+        offset={offset}
+        starDeltaReference={projects[0]?.delta ?? 0}
+      />
+    </div>
+  )
+}

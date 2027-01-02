@@ -1,5 +1,6 @@
 ---
-import type { LanguageCode, RawProject } from "~/schema";
+import type { LanguageCode, Pill, RawProject } from "~/schema";
+import { hasOneOfTags } from "~/utils/process-project-data";
 import ProjectInteractive from "./project-interactive.tsx";
 import ProjectDetails from "./project-details.astro";
 import ProjectSummary from "./project-summary.astro";
@@ -8,9 +9,12 @@ interface Props {
   projects: RawProject[];
   language: LanguageCode;
   year: number;
+  tagsByCode: Map<string, string>;
   openFirstProject?: boolean;
   offset?: number;
   starDeltaReference: number;
+  pills?: Pill[];
+  visibleCount?: number;
 }
 
 const {
@@ -19,14 +23,17 @@ const {
   offset = 0,
   language,
   year,
+  tagsByCode,
   starDeltaReference,
+  pills,
+  visibleCount,
 } = Astro.props;
 ---
 
 <div class="project-list">
   {
     projects.map((project, index) => {
-      return (
+      const item = (
         // @ts-expect-error todo: fix this type, how to type correctly slots with Preact?
         <ProjectInteractive
           client:visible
@@ -43,8 +50,27 @@ const {
             project={project}
             language={language}
             year={year}
+            tagsByCode={tagsByCode}
           />
         </ProjectInteractive>
+      );
+
+      if (!pills) {
+        return item;
+      }
+
+      const matchingPills = pills
+        .filter((pill) => hasOneOfTags(project, pill.tags))
+        .map((pill) => pill.key);
+
+      return (
+        <div
+          class="project-list-item"
+          data-pills={matchingPills.join(" ")}
+          hidden={visibleCount !== undefined && index >= visibleCount}
+        >
+          {item}
+        </div>
       );
     })
   }
