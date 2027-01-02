@@ -5,7 +5,7 @@ language: en
 
 JavaScript Rising Stars is 10 years old! 🎂
 
-In 2016, {vuejs} won our first edition with 26,000 stars. This year, {openclaw}, an AI agent, gained nearly 400,000. So much has changed that I asked myself: do we still need this ranking, now that agents can choose our tools for us?
+In 2016, {vuejs} won our first edition with 26,000 new stars. This year, {openclaw}, an AI agent, gained nearly 400,000. So much has changed that I asked myself: do we still need this ranking, now that agents can choose our tools for us?
 
 I believe we do. An agent can pick a library in seconds, but we are the ones who live with that choice. Knowing our tools still matters.
 
