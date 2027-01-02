@@ -48,11 +48,8 @@ const byYearData = orderBy(rawItems, ["id"], ["asc"]).map((item) => ({
 // Remove the `hasGap` condition when the data includes `yearly`:
 // https://github.com/bestofjs/bestofjs/issues/608
 const firstRankedIndex = byYearData.findIndex((item) => item.y > 0);
-const editionIndex = byYearData.findIndex(
-  (item) => item.x === `'${String(year).slice(2)}`,
-);
 const hasGap = byYearData
-  .slice(firstRankedIndex, editionIndex + 1)
+  .slice(firstRankedIndex)
   .some((item) => item.y <= 0);
 
 const showByYearData =

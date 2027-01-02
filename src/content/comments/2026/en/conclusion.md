@@ -44,6 +44,8 @@ On the other hand, AI gives incredible power to people who know what to build. O
 Agents also write more code than we can review, so I expect verification to be a big topic in 2027. Two ideas to explore:
 
 - **Property-based testing**: you describe a rule that must always be true, and the tool generates inputs to try to break it. [fast-check](https://github.com/dubzzz/fast-check) has done it for years, {tear} arrived in December, and [TanStack Oracles](https://github.com/TanStack/oracles) is made for coding agents.
-- **Proofs in the types**: with [gdp-ts](https://github.com/rauchg/gdp-ts), a sensitive function does not compile if you forgot to check the user's permissions.
+- **Proofs in the types**: with [gdp-ts](https://github.com/rauchg/gdp-ts), a sensitive function does not compile if you forgot to check the user's permissions. Its lint rules come as an [optional preset](https://www.ultracite.ai/docs/presets#authorization-proofs-with-gdp-ts) of the linter Ultracite.
 
-{react}, {vuejs} and {nodejs} were already there in 2016, and they are still here. So are we! See you next year!
+We are in the middle of an industrial revolution, and we watch it happen in real time. It's easy to see only what we lose. So let's appreciate the good things of this edition: Meta opened {astryx}, a design system it kept internal for eight years. {vite-plus} became open source. {solid} shipped version 2.0 after five years of work. And {pretext}, a tiny library about text layout, made developers play for days.
+
+Open source is changing, but people still build and share, and it's still fun. See you next year!
