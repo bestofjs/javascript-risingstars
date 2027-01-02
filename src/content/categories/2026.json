@@ -4,14 +4,14 @@
     "limit": 10,
     "count": 50,
     "excludedTags": ["ai"],
-    "availableComments": ["en"]
+    "availableComments": ["en", "ja"]
   },
   {
     "key": "ai",
     "tags": ["ml", "ai"],
     "limit": 10,
     "count": 30,
-    "availableComments": ["en"],
+    "availableComments": ["en", "ja"],
     "guest": "jherr",
     "pills": [
       { "key": "personal-agents", "tags": ["ai-assistant"] },
@@ -24,35 +24,35 @@
   {
     "key": "framework",
     "count": 15,
-    "availableComments": ["en"]
+    "availableComments": ["en", "ja"]
   },
   {
     "key": "react",
     "tags": ["react"],
     "count": 20,
     "excluded": ["react", "react-native", "storybook", "trpc", "expo"],
-    "availableComments": ["en"]
+    "availableComments": ["en", "ja"]
   },
   {
     "key": "nodejs-framework",
     "tags": ["backend-framework", "fullstack"],
     "limit": 10,
     "count": 20,
-    "availableComments": ["en"]
+    "availableComments": ["en", "ja"]
   },
   {
     "key": "build",
     "tags": ["build", "lint", "formatter"],
     "limit": 5,
     "count": 10,
-    "availableComments": ["en"]
+    "availableComments": ["en", "ja"]
   },
   {
     "key": "mobile",
     "tags": ["mobile", "react-native"],
     "limit": 10,
     "count": 10,
-    "availableComments": ["en"],
+    "availableComments": ["en", "ja"],
     "guest": "jamiebirch"
   },
   {

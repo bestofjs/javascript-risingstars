@@ -1,0 +1,52 @@
+{
+  "page": {
+    "title": "2026年 JavaScript ライジングスター",
+    "description": "2026年のJavaScriptの動向をまとめました。AIエージェントの台頭、フレームワーク、Reactエコシステム、ビルドツールと、その背景を紹介します。"
+  },
+  "header": {
+    "title": "2026年 JavaScript ライジングスター"
+  },
+  "introduction": {
+    "table_of_contents": "目次",
+    "explanation": "以下のグラフは、過去12か月間にGitHubで増えたスター数を比較したものです。対象は、Webプラットフォーム関連の優れたプロジェクトを集めた{{link}}の掲載プロジェクトです。プロジェクトをクリックすると、詳細を表示できます。",
+    "rankings_pending": "2026年のランキングは現在準備中です。"
+  },
+  "conclusion": "おわりに",
+  "categories": {
+    "all": "総合ランキング（AIを除く）",
+    "framework": "フロントエンドフレームワーク",
+    "nodejsframework": "バックエンド/フルスタック",
+    "react": "React エコシステム",
+    "vue": "Vue エコシステム",
+    "angular": "Angular エコシステム",
+    "mobile": "モバイル",
+    "desktop": "デスクトップ",
+    "compiler": "JS コンパイラ",
+    "build": "ビルドツール",
+    "testframework": "テストツール",
+    "ide": "IDEとエディタ",
+    "ssg": "静的サイトジェネレータ",
+    "cssinjs": "CSS in JavaScript",
+    "cssframework": "CSS フレームワーク",
+    "statemanagement": "状態管理",
+    "graphql": "GraphQL",
+    "misc": "その他",
+    "learning": "学習リソース",
+    "ai": "AI",
+    "csslib": "CSSライブラリ",
+    "chart": "図形描画ライブラリ",
+    "component": "コンポーネントライブラリ"
+  },
+  "pills": {
+    "label": "プロジェクトを絞り込む",
+    "all": "すべて",
+    "personal-agents": "パーソナルエージェント",
+    "coding-agents": "コーディングエージェント",
+    "context-memory": "コンテキストとメモリ",
+    "orchestrators": "オーケストレーター",
+    "mcp": "MCP"
+  },
+  "social": {
+    "text": "2026年のJavaScriptの動きを俯瞰しよう"
+  }
+}

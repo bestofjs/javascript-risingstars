@@ -5,4 +5,4 @@ userId: 59875779
 url: https://github.com/naokihaba
 ---
 
-Front-end Developer loving Vue ecosystem
+Vite+ Core Team
