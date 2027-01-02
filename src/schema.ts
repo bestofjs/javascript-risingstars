@@ -53,20 +53,29 @@ export const allLanguagesSchema = z.array(languageSchema);
 
 export type Language = z.infer<typeof languageSchema>;
 
-export const yearSchema = z.coerce.number().min(2016).max(2025);
+export const yearSchema = z.coerce.number().min(2016).max(2026);
 
 export const allYearsSchema = z.array(
   z.object({
     year: yearSchema,
     languages: z.array(languageCodeSchema),
+    current: z.boolean().optional(),
   }),
 );
+
+export const pillSchema = z.object({
+  key: z.string(),
+  tags: z.array(z.string()).min(1),
+});
+
+export type Pill = z.infer<typeof pillSchema>;
 
 export const categorySchema = z.object({
   key: z.string(),
   limit: z.number().optional(),
   count: z.number().optional(),
   tags: z.array(z.string()).optional(),
+  bestOfJsTags: z.array(z.string()).optional(),
   excluded: z.array(z.string()).optional(),
   excludedTags: z.array(z.string()).optional(),
   availableComments: z.array(z.string()).optional(),
@@ -74,6 +83,7 @@ export const categorySchema = z.object({
   expertStories: z.array(z.string()).optional(),
   disabled: z.boolean().optional(),
   isTruncated: z.boolean().optional(),
+  pills: z.array(pillSchema).optional(),
 });
 
 export type Category = z.infer<typeof categorySchema>;

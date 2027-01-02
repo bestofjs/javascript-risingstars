@@ -1,0 +1,104 @@
+[
+  {
+    "key": "all",
+    "limit": 10,
+    "count": 50,
+    "excludedTags": ["ai"],
+    "availableComments": ["en"]
+  },
+  {
+    "key": "ai",
+    "tags": ["ml", "ai"],
+    "limit": 10,
+    "count": 30,
+    "availableComments": ["en"],
+    "guest": "jherr",
+    "pills": [
+      { "key": "personal-agents", "tags": ["ai-assistant"] },
+      { "key": "coding-agents", "tags": ["ai-coding-agent"] },
+      { "key": "context-memory", "tags": ["ai-context"] },
+      { "key": "orchestrators", "tags": ["ai-orchestrator"] },
+      { "key": "mcp", "tags": ["mcp"] }
+    ]
+  },
+  {
+    "key": "framework",
+    "count": 15,
+    "availableComments": ["en"]
+  },
+  {
+    "key": "react",
+    "tags": ["react"],
+    "count": 20,
+    "excluded": ["react", "react-native", "storybook", "trpc", "expo"],
+    "availableComments": ["en"]
+  },
+  {
+    "key": "nodejs-framework",
+    "tags": ["backend-framework", "fullstack"],
+    "limit": 10,
+    "count": 20,
+    "availableComments": ["en"]
+  },
+  {
+    "key": "build",
+    "tags": ["build", "lint", "formatter"],
+    "limit": 5,
+    "count": 10,
+    "availableComments": ["en"]
+  },
+  {
+    "key": "mobile",
+    "tags": ["mobile", "react-native"],
+    "limit": 10,
+    "count": 10,
+    "availableComments": ["en"],
+    "guest": "jamiebirch"
+  },
+  {
+    "key": "vue",
+    "count": 10,
+    "excluded": ["vuejs", "vuejs-2", "directus", "wikijs", "tiptap"],
+    "excludedTags": ["react", "nextjs"],
+    "availableComments": []
+  },
+  {
+    "key": "statemanagement",
+    "tags": ["state"],
+    "limit": 5,
+    "count": 10,
+    "availableComments": []
+  },
+  {
+    "key": "css-in-js",
+    "tags": ["css-in-js", "atomic-css", "css-lib"],
+    "count": 10,
+    "availableComments": [],
+    "excluded": ["chakra-ui"]
+  },
+  {
+    "key": "component",
+    "count": 10,
+    "availableComments": [],
+    "excluded": []
+  },
+  {
+    "key": "test-framework",
+    "tags": ["test", "test-framework", "automation"],
+    "bestOfJsTags": ["test"],
+    "excludedTags": ["ai"],
+    "excluded": ["json-server"],
+    "count": 10,
+    "availableComments": []
+  },
+  {
+    "key": "desktop",
+    "count": 5,
+    "availableComments": []
+  },
+  {
+    "key": "ssg",
+    "count": 10,
+    "availableComments": []
+  }
+]

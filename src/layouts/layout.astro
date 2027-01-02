@@ -1,4 +1,5 @@
 ---
+import { existsSync } from "node:fs";
 import "@fontsource-variable/roboto-slab/index.css";
 import "@fontsource/space-mono/400.css";
 import "@fontsource/space-mono/400-italic.css";
@@ -23,7 +24,10 @@ const description = t("page.description");
 const rootURL =
   process.env.NEXT_PUBLIC_ROOT_URL || "https://risingstars.js.org"; // env. variable setup from Vercel dashboard
 const pageURL = `${rootURL}/${year}/${language}`;
-const imageURL = `${rootURL}/img/${year}/${language}/rising-stars.png`; // Twitter needs an absolute URL?
+const imagePath = `/img/${year}/${language}/rising-stars.png`;
+const imageURL = existsSync(`public${imagePath}`)
+  ? `${rootURL}${imagePath}`
+  : undefined;
 ---
 
 <!doctype html>
@@ -44,9 +48,15 @@ const imageURL = `${rootURL}/img/${year}/${language}/rising-stars.png`; // Twitt
     <meta property="og:description" content={description} />
     <meta property="og:type" content="article" />
     <meta property="og:url" content={pageURL} />
-    <meta property="og:image" content={imageURL} />
-    <meta name="twitter:image:src" content={imageURL} />
-    <meta name="twitter:card" content="summary_large_image" />
+    {
+      imageURL && (
+        <>
+          <meta property="og:image" content={imageURL} />
+          <meta name="twitter:image:src" content={imageURL} />
+          <meta name="twitter:card" content="summary_large_image" />
+        </>
+      )
+    }
     {preloadImage && <link rel="preload" as="image" href={preloadImage} />}
   </head>
   <body class={`year${year}`}>

@@ -12,6 +12,12 @@ export function getAllYears() {
   return getYearSettings().map(({ year }) => year);
 }
 
+export function isCurrentYear(year: number) {
+  return Boolean(
+    getYearSettings().find(({ year: y }) => y === year)?.current,
+  );
+}
+
 export function getAllLanguages() {
   const parsedLanguages = allLanguagesSchema.parse(allLanguages);
   return parsedLanguages;

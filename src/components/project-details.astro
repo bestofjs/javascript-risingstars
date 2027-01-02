@@ -1,20 +1,23 @@
 ---
-import { useTranslations } from "~/i18n/utils";
+import { useCommonTranslations, useTranslations } from "~/i18n/utils";
 import { formatStarNumber } from "./project-shared";
 import BarChartByMonth from "./bar-chart-by-month.astro";
 import LoadingIndicator from "./loading-indicator.astro";
 import type { LanguageCode, RawProject } from "~/schema";
+import { getProjectTagLinks } from "~/utils/bestofjs-links";
 
 export interface Props {
   project: RawProject;
   language: LanguageCode;
   year: number;
+  tagsByCode: Map<string, string>;
 }
 
-const { project, language, year } = Astro.props;
+const { project, language, year, tagsByCode } = Astro.props;
 const { url, full_name, stars, slug } = project;
 
 const bestOfJsURL = `https://bestofjs.org/projects/${slug}`;
+const tagLinks = getProjectTagLinks(project.tags, tagsByCode);
 
 function formatProjectCreationDate(project: RawProject) {
   const date = project.created_at.toISOString();
@@ -28,6 +31,7 @@ function formatURL(url: string) {
 }
 
 const { t } = await useTranslations(language, year);
+const tCommon = await useCommonTranslations(language);
 ---
 
 <div class="project-details">
@@ -89,6 +93,25 @@ const { t } = await useTranslations(language, year);
       }
       <div>Best of JS</div>
       <a href={bestOfJsURL}>{formatURL(bestOfJsURL)}</a>
+      {
+        tagLinks.length > 0 && (
+          <>
+            <div>{tCommon("view_project.tags")}</div>
+            <div class="project-tags">
+              {tagLinks.map((tag, index) => (
+                <>
+                  {index > 0 && (
+                    <span class="tag-separator" aria-hidden="true">
+                      ·
+                    </span>
+                  )}
+                  <a href={tag.url}>{tag.name}</a>
+                </>
+              ))}
+            </div>
+          </>
+        )
+      }
     </div>
   </div>
 </div>
@@ -116,6 +139,14 @@ const { t } = await useTranslations(language, year);
       grid-template-columns: 100px 1fr;
       gap: 5px;
       font-size: var(--smallish-font);
+    }
+    .project-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.15rem 0.35rem;
+    }
+    .tag-separator {
+      color: var(--lightest-text-color);
     }
   }
 </style>

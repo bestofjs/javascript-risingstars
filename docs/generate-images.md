@@ -38,7 +38,7 @@ public/img/2025
     └── rising-stars.png
 ```
 
-- `:year/banner.png`: one per year, shared by all languages because it contains no text. It is transparent: the page adds the gradient.
+- `:year/banner.png`: one per year, shared by all languages because it contains no text. It is transparent, and the page adds the gradient.
 - `:year/:language/rising-stars.png`: one per language, because the title is part of the image.
 - `public/img/guests` contains the photos of the guest writers, not covered here.
 
@@ -97,14 +97,14 @@ Expected sizes, from the 2025 English edition:
 
 ### 5. Check
 
-- No code change is needed: the pages find the images from the year and the language
+- No code change is needed because the pages find the images from the year and the language
 - `file public/img/2025/banner.png public/img/2025/en/*.png` shows the sizes of the first table
 - Look at both images: no missing logo, readable title, no visible color banding
-- The banner is transparent: no orange or white rectangle in the hero of `http://localhost:4321/2025/en`, on desktop and mobile
+- The banner is transparent, with no orange or white rectangle in the hero of `http://localhost:4321/2025/en`, on desktop and mobile
 
 ## Adding a language
 
-The title of the social image is written by hand for each language in `src/components/design/social-image.astro`. A language without a title gives an image with **no text**: this is the case for `ru` and `id`. Add the title there before capturing.
+The title of the social image is written by hand for each language in `src/components/design/social-image.astro`. A language without a title gives an image with **no text**, which is the case for `ru` and `id`. Add the title there before capturing.
 
 ## Related files
 

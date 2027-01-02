@@ -5,13 +5,13 @@ function getSortedProjects(projectsBySlug: Map<string, RawProject>) {
   return orderBy(Array.from(projectsBySlug.values()), ["delta"], ["desc"]);
 }
 
+export function hasOneOfTags(project: RawProject, tags: string[]) {
+  return tags.some((tag) => project.tags.includes(tag));
+}
+
 function isMatchingTag(category: Category, project: RawProject) {
-  const hasIncludedTag = (category.tags || [category.key]).some((tag) =>
-    project.tags.includes(tag),
-  );
-  const hasExcludedTag = (category.excludedTags || []).some((tag) =>
-    project.tags.includes(tag),
-  );
+  const hasIncludedTag = hasOneOfTags(project, category.tags || [category.key]);
+  const hasExcludedTag = hasOneOfTags(project, category.excludedTags || []);
 
   return hasIncludedTag && !hasExcludedTag;
 }
@@ -20,7 +20,12 @@ function filterByTag(sortedProjects: RawProject[], category: Category) {
   const { key, excluded, count } = category;
   const isMatching = (project: RawProject) => {
     if (key === "all") {
-      return !["learning", "meta"].some((tag) => project.tags.includes(tag));
+      const excludedTags = [
+        "learning",
+        "meta",
+        ...(category.excludedTags || []),
+      ];
+      return !hasOneOfTags(project, excludedTags);
     }
     return isMatchingTag(category, project);
   };

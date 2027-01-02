@@ -1,0 +1,90 @@
+---
+import { useTranslations } from "~/i18n/utils";
+import type { LanguageCode, Pill, RawProject } from "~/schema";
+import { hasOneOfTags } from "~/utils/process-project-data";
+
+export interface Props {
+  projects: RawProject[];
+  pills: Pill[];
+  language: LanguageCode;
+  year: number;
+}
+
+const { projects, pills, language, year } = Astro.props;
+const { t } = await useTranslations(language, year);
+
+const pillsWithCounts = pills
+  .map((pill) => ({
+    ...pill,
+    count: projects.filter((project) => hasOneOfTags(project, pill.tags))
+      .length,
+  }))
+  .filter((pill) => pill.count > 0);
+---
+
+{
+  pillsWithCounts.length > 0 && (
+    <div class="ranking-pills" role="group" aria-label={t("pills.label")}>
+      <button type="button" class="pill" data-pill="" aria-pressed="true">
+        <span class="pill-label">{t("pills.all")}</span>
+        <span class="pill-count">{projects.length}</span>
+      </button>
+      {pillsWithCounts.map((pill) => (
+        <button
+          type="button"
+          class="pill"
+          data-pill={pill.key}
+          aria-pressed="false"
+        >
+          <span class="pill-label">{t(`pills.${pill.key}`)}</span>
+          <span class="pill-count">{pill.count}</span>
+        </button>
+      ))}
+    </div>
+  )
+}
+
+<style>
+  .ranking-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: var(--spacing);
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    background: none;
+    color: var(--text-color);
+    font-family: "Space Mono", monospace;
+    font-size: var(--small-font);
+    line-height: 1.4;
+    cursor: pointer;
+  }
+  .pill:hover {
+    background: var(--hover-color);
+    border-color: var(--active-color);
+    color: var(--active-color);
+  }
+  .pill:focus-visible {
+    outline: 2px solid var(--active-color);
+    outline-offset: 2px;
+  }
+  .pill[aria-pressed="true"] {
+    background: var(--active-color);
+    border-color: var(--active-color);
+    color: var(--white);
+    font-weight: 700;
+  }
+  .pill[aria-pressed="true"]::before {
+    content: "●";
+    font-size: 0.65em;
+  }
+  .pill-count {
+    font-size: 0.9em;
+  }
+</style>
