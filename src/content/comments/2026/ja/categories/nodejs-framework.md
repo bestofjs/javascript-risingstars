@@ -17,10 +17,10 @@ language: ja
 
 #### フレームワークはまだ必要か？
 
-[TanStack Start](https://tanstack.com/blog/tanstack-start-1-0)は、10月にバージョン1.0になりました。{tanstack-router}（11位）と同じリポジトリにあるので、トップ5には出てきません。それでも、多くの開発者がNext.jsに代わる最良の選択肢だと考えています。
+[TanStack Start](https://tanstack.com/blog/tanstack-start-1-0)は、10月にバージョン1.0になりました。TanStack Routerとリポジトリが同じなので、ランキングでは{tanstack-router}としてまとめて11位です。それでも、多くの開発者がNext.jsに代わる最良の選択肢だと考えています。
 
 Kent C. Dodds氏は、自分の製品を{remix} 3からTanStack Startに[移行した理由](https://kody.codes/blog/why-we-moved-kody-from-remix-3-to-tanstack-start)を説明しています。移行には、TanStack Startの作者も協力しました。Remix 3にはクライアントサイドのルーターがないので、エージェントが自作し、その修正に何か月も費やしたそうです。Dodds氏の結論はこうです。
 
 > エージェントがフレームワークの機能を何度も作り直しているなら、それはエージェントではなく、フレームワークに問題があるというサインだ。
 
-つまり、フレームワークはまだ必要です。難しい問題を、開発者とエージェントのために一度で解決してくれます。
+つまり、フレームワークはまだ必要です。難しい問題はフレームワークが一度解決してくれるので、開発者もエージェントも解き直さずに済みます。
